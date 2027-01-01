@@ -1,0 +1,110 @@
+name: WenyanQuest
+options:
+  bundleIdPrefix: com.starryskyehk
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: ""
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGNING_ALLOWED: "NO"
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+    CLANG_ENABLE_MODULES: "YES"
+    TARGETED_DEVICE_FAMILY: "1,2"
+
+targets:
+  WenyanQuest:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: WenyanQuest
+        excludes:
+          - "Resources/Data"
+          - "Resources/Data/**"
+          - "Info.plist"
+      - path: WenyanQuest/Resources/Data/prescribed_texts_part1.json
+        type: file
+        buildPhase: resources
+      - path: WenyanQuest/Resources/Data/prescribed_texts_part2.json
+        type: file
+        buildPhase: resources
+      - path: WenyanQuest/Resources/Data/units.json
+        type: file
+        buildPhase: resources
+      - path: WenyanQuest/Resources/Data/lexicon.json
+        type: file
+        buildPhase: resources
+      - path: WenyanQuest/Resources/Data/extra_passages.json
+        type: file
+        buildPhase: resources
+      - path: WenyanQuest/Resources/Data/modern_reading.json
+        type: file
+        buildPhase: resources
+      - path: WenyanQuest/Resources/Data/writing_materials.json
+        type: file
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_NAME: WenyanQuest
+        PRODUCT_BUNDLE_IDENTIFIER: com.starryskyehk.wenyanquest
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: "NO"
+        INFOPLIST_FILE: WenyanQuest/Info.plist
+        SWIFT_EMIT_LOC_STRINGS: "NO"
+        ENABLE_PREVIEWS: "NO"
+        ENABLE_BITCODE: "NO"
+        SUPPORTS_MACCATALYST: "NO"
+    info:
+      path: WenyanQuest/Info.plist
+      properties:
+        CFBundleDevelopmentRegion: zh-Hant
+        CFBundleDisplayName: "文言衝3"
+        CFBundleExecutable: "$(EXECUTABLE_NAME)"
+        CFBundleIdentifier: "$(PRODUCT_BUNDLE_IDENTIFIER)"
+        CFBundleInfoDictionaryVersion: "6.0"
+        CFBundleLocalizations:
+          - zh-Hant
+          - zh-Hans
+        CFBundleName: "文言衝3"
+        CFBundlePackageType: "APPL"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        ITSAppUsesNonExemptEncryption: false
+        LSRequiresIPhoneOS: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIApplicationSupportsIndirectInputEvents: true
+        UILaunchScreen: {}
+        UIStatusBarStyle: UIStatusBarStyleDefault
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
+
+schemes:
+  WenyanQuest:
+    build:
+      targets:
+        WenyanQuest: all
+    run:
+      config: Debug
+    archive:
+      config: Release

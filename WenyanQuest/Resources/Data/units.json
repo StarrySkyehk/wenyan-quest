@@ -1,0 +1,3019 @@
+[
+  {
+    "id": "unit_01",
+    "order": 1,
+    "title": "文言破冰入門",
+    "subtitle": "六大救命虛詞：之乎者也其以",
+    "colorHex": "58CC02",
+    "icon": "sparkles",
+    "lessons": [
+      {
+        "id": "u01_l01",
+        "title": "「之」的三個身份",
+        "xpReward": 20,
+        "icon": "star.fill",
+        "questions": [
+          {
+            "id": "q_u01_01",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「學而時習之」中「之」是甚麼意思？",
+            "options": [
+              "的",
+              "代詞（它，指學過的知識）",
+              "往、去",
+              "語氣詞"
+            ],
+            "correctIndex": 1,
+            "explanation": "動詞「習」後面的「之」通常作代詞，指代前面提過的事物。",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u01_02",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「先帝之殊遇」中「之」應譯作：",
+            "options": [
+              "代詞（他）",
+              "結構助詞（的）",
+              "去、往",
+              "不譯"
+            ],
+            "correctIndex": 1,
+            "explanation": "兩個名詞（先帝、殊遇）中間的「之」，九成解作「的」。",
+            "relatedTextId": "text_06"
+          },
+          {
+            "id": "q_u01_03",
+            "type": "wordOrder",
+            "skillTag": "語譯",
+            "prompt": "拼出「學而時習之」的正確白話語譯：",
+            "sourceText": "學而時習之",
+            "wordBank": [
+              "並",
+              "溫習",
+              "立刻",
+              "學習",
+              "時常",
+              "它",
+              "忘記"
+            ],
+            "correctSequence": [
+              "學習",
+              "並",
+              "時常",
+              "溫習",
+              "它"
+            ],
+            "explanation": "「而」表順承，「時」＝時常，「之」代指所學知識。",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u01_04",
+            "type": "matchPairs",
+            "skillTag": "虛詞配對",
+            "prompt": "把「之」的不同用法與判斷線索配對：",
+            "pairs": [
+              {
+                "left": "動詞＋之",
+                "right": "代詞：它／他／這"
+              },
+              {
+                "left": "名詞＋之＋名詞",
+                "right": "結構助詞：的"
+              },
+              {
+                "left": "動詞：之＋地點",
+                "right": "去、往、到"
+              },
+              {
+                "left": "主語＋之＋謂語",
+                "right": "取消句子獨立性，不譯"
+              }
+            ],
+            "explanation": "看清楚「之」字前後的詞性，十秒就能鎖定正確意思！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u01_05",
+            "type": "clozeFill",
+            "skillTag": "名句補全",
+            "prompt": "補全名句中的關鍵字：",
+            "sentence": "均之二策，寧許以負秦曲。",
+            "blanks": [
+              "之",
+              "寧"
+            ],
+            "options": [
+              "寧",
+              "敢",
+              "之",
+              "乎"
+            ],
+            "explanation": "「均之二策」的「之」作指示代詞「這」解；「寧」＝寧可。",
+            "relatedTextId": "text_05"
+          }
+        ]
+      },
+      {
+        "id": "u01_l02",
+        "title": "「乎、者、也」句尾密碼",
+        "xpReward": 20,
+        "icon": "text.bubble.fill",
+        "questions": [
+          {
+            "id": "q_u01_06",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「不亦說乎？」的「乎」表達甚麼語氣？",
+            "options": [
+              "陳述",
+              "疑問（嗎、呢）",
+              "命令",
+              "否定"
+            ],
+            "correctIndex": 1,
+            "explanation": "「乎」放在疑問句句尾，相當於現代漢語的「嗎、呢」。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u01_07",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「生乎吾前」中「乎」放在句中動詞後，相當於哪個字？",
+            "options": [
+              "嗎",
+              "於（在）",
+              "也",
+              "的"
+            ],
+            "correctIndex": 1,
+            "explanation": "句中的「乎」多數作介詞，用法同「於」，解作「在、對、比」。",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u01_08",
+            "type": "matchPairs",
+            "skillTag": "句尾密碼",
+            "prompt": "配對文言虛詞與最常見意思：",
+            "pairs": [
+              {
+                "left": "乎（句尾）",
+                "right": "嗎／呢／啊"
+              },
+              {
+                "left": "也（句尾）",
+                "right": "表判斷或陳述，不譯「also」"
+              },
+              {
+                "left": "者",
+                "right": "……的人／事物"
+              },
+              {
+                "left": "亦",
+                "right": "也、同樣"
+              }
+            ],
+            "explanation": "切記：文言的「also」是「亦」，不是「也」！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u01_09",
+            "type": "wordOrder",
+            "skillTag": "語譯",
+            "prompt": "拼出《論語》這句的白話語譯：",
+            "sourceText": "仁者安仁",
+            "wordBank": [
+              "安於",
+              "仁德",
+              "逃避",
+              "有仁德的人",
+              "踐行",
+              "覺得"
+            ],
+            "correctSequence": [
+              "有仁德的人",
+              "安於",
+              "踐行",
+              "仁德"
+            ],
+            "explanation": "「者」＝……的人，遇見「X者」直接譯作「X的人」。",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u01_10",
+            "type": "clozeFill",
+            "skillTag": "判斷句",
+            "prompt": "補全《師說》的經典判斷句：",
+            "sentence": "師者，所以傳道受業解惑也。",
+            "blanks": [
+              "者",
+              "也"
+            ],
+            "options": [
+              "也",
+              "焉",
+              "者",
+              "乎"
+            ],
+            "explanation": "「……者，……也」是文言最標準的判斷句格式。",
+            "relatedTextId": "text_07"
+          }
+        ]
+      },
+      {
+        "id": "u01_l03",
+        "title": "「其」與「以」秒懂術",
+        "xpReward": 20,
+        "icon": "key.fill",
+        "questions": [
+          {
+            "id": "q_u01_11",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「君子恥其言而過其行」中兩個「其」字解作：",
+            "options": [
+              "難道",
+              "他的／自己的",
+              "那個",
+              "大概"
+            ],
+            "correctIndex": 1,
+            "explanation": "名詞（言、行）前面的「其」多數是領屬代詞「他的、自己的」。",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u01_12",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「不以物喜，不以己悲」中「以」字解作：",
+            "options": [
+              "用、拿",
+              "因為",
+              "用來",
+              "認為"
+            ],
+            "correctIndex": 1,
+            "explanation": "代入試讀：「不因為外物而喜，不因為自己得失而悲」，最通順！",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u01_13",
+            "type": "matchPairs",
+            "skillTag": "一詞多義",
+            "prompt": "把「以」的例句與正確意思配對：",
+            "pairs": [
+              {
+                "left": "以錢覆其口",
+                "right": "用、拿"
+              },
+              {
+                "left": "不以物喜",
+                "right": "因為"
+              },
+              {
+                "left": "屬予作文以記之",
+                "right": "來、用來（目的）"
+              },
+              {
+                "left": "先帝不以臣卑鄙",
+                "right": "認為（以為）"
+              }
+            ],
+            "explanation": "記住「以」的四字口訣：用、因為、來、認為！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u01_14",
+            "type": "clozeFill",
+            "skillTag": "虛詞填空",
+            "prompt": "補全《岳陽樓記》名句：",
+            "sentence": "不以物喜，不以己悲。",
+            "blanks": [
+              "物",
+              "己"
+            ],
+            "options": [
+              "己",
+              "天",
+              "物",
+              "人"
+            ],
+            "explanation": "「以」作介詞「因為」，帶出古仁人不受外在境遇影響的胸襟。",
+            "relatedTextId": "text_09"
+          }
+        ]
+      },
+      {
+        "id": "u01_l04",
+        "title": "虛詞大亂鬥：「而、於、乃、則」",
+        "xpReward": 25,
+        "icon": "flame.fill",
+        "questions": [
+          {
+            "id": "q_u01_15",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「青，取之於藍，而青於藍」中「而」和兩個「於」分別解作：",
+            "options": [
+              "並且；在；在",
+              "卻（轉折）；從；比",
+              "就；對；向",
+              "而且；被；比"
+            ],
+            "correctIndex": 1,
+            "explanation": "「取之於藍」＝從藍草取得；「而」表轉折「卻」；「青於藍」＝比藍草更青。",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u01_16",
+            "type": "multipleChoice",
+            "skillTag": "虛詞",
+            "prompt": "「於其身也，則恥師焉」的「則」字表甚麼關係？",
+            "options": [
+              "順承（就）",
+              "轉折（卻、可是）",
+              "並列（又）",
+              "假設（如果）"
+            ],
+            "correctIndex": 1,
+            "explanation": "前面說替兒子找老師，這裡對自己「卻」恥於從師，態度相反！",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u01_17",
+            "type": "wordOrder",
+            "skillTag": "語譯",
+            "prompt": "拼出「冰，水為之，而寒於水」的語譯：",
+            "sourceText": "冰，水為之，而寒於水",
+            "wordBank": [
+              "凝結成的，",
+              "比水",
+              "並且",
+              "冰是水",
+              "卻",
+              "更寒冷。",
+              "在水中"
+            ],
+            "correctSequence": [
+              "冰是水",
+              "凝結成的，",
+              "卻",
+              "比水",
+              "更寒冷。"
+            ],
+            "explanation": "「而」譯「卻」，「寒於水」是形容詞＋於＋名詞（比……更……）。",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u01_18",
+            "type": "matchPairs",
+            "skillTag": "四大連副詞",
+            "prompt": "配對這四個高頻虛詞最典型的考法：",
+            "pairs": [
+              {
+                "left": "而（前後相反）",
+                "right": "卻、但是"
+              },
+              {
+                "left": "於（形容詞後）",
+                "right": "比"
+              },
+              {
+                "left": "乃（時間語境）",
+                "right": "於是、才、竟然"
+              },
+              {
+                "left": "則（條件句）",
+                "right": "就、那麼"
+              }
+            ],
+            "explanation": "掌握這八個常用虛詞，已經能破解卷一文言超過七成句子骨架！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u01_19",
+            "type": "clozeFill",
+            "skillTag": "名句補全",
+            "prompt": "補全《論語》「學而不思則罔」的虛詞：",
+            "sentence": "學而不思則罔，思而不學則殆。",
+            "blanks": [
+              "而",
+              "則"
+            ],
+            "options": [
+              "則",
+              "於",
+              "而",
+              "乃"
+            ],
+            "explanation": "「而」表轉折（卻），「則」表結果（就）。",
+            "relatedTextId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit_02",
+    "order": 2,
+    "title": "高頻實詞不踩坑",
+    "subtitle": "一詞多義與古今異義：走兵去亡故道書病",
+    "colorHex": "1CB0F6",
+    "icon": "magnifyingglass",
+    "lessons": [
+      {
+        "id": "u02_l01",
+        "title": "動作陷阱：走、去、亡、趨",
+        "xpReward": 20,
+        "icon": "figure.run",
+        "questions": [
+          {
+            "id": "q_u02_01",
+            "type": "multipleChoice",
+            "skillTag": "古今異義",
+            "prompt": "「雙兔傍地走」中的「走」字在文言裏解作：",
+            "options": [
+              "散步",
+              "奔跑",
+              "離開",
+              "跳躍"
+            ],
+            "correctIndex": 1,
+            "explanation": "文言的「走」是跑（粵語保留了「走佬」之意！），散步行走要用「行」。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u02_02",
+            "type": "multipleChoice",
+            "skillTag": "古今異義",
+            "prompt": "《岳陽樓記》「去國懷鄉」中「去」解作：",
+            "options": [
+              "前往國家",
+              "離開京城",
+              "除掉國君",
+              "過去的國家"
+            ],
+            "correctIndex": 1,
+            "explanation": "「去」古義是「離開」；「國」古義常指「國都、京城」！",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u02_03",
+            "type": "multipleChoice",
+            "skillTag": "通假與古義",
+            "prompt": "「今亡亦死」和「亡羊補牢」中的「亡」分別指：",
+            "options": [
+              "都是死亡",
+              "逃跑；丟失",
+              "滅亡；忘記",
+              "沒有；死亡"
+            ],
+            "correctIndex": 1,
+            "explanation": "「亡」不一定是死！有逃跑、丟失、滅亡，有時更通「無」（沒有）。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u02_04",
+            "type": "matchPairs",
+            "skillTag": "動作古義",
+            "prompt": "把文言動作詞配對到正確現代意思：",
+            "pairs": [
+              {
+                "left": "走",
+                "right": "奔跑、逃跑"
+              },
+              {
+                "left": "去",
+                "right": "離開"
+              },
+              {
+                "left": "亡",
+                "right": "逃亡／丟失／通「無」"
+              },
+              {
+                "left": "趨",
+                "right": "快步走、小跑"
+              }
+            ],
+            "explanation": "這四個字是 DSE 翻譯題的頭號失分陷阱，務必倒背如流！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u02_05",
+            "type": "wordOrder",
+            "skillTag": "語譯",
+            "prompt": "拼出《岳陽樓記》「去國懷鄉」的正確語譯：",
+            "sourceText": "去國懷鄉",
+            "wordBank": [
+              "京城，",
+              "家鄉。",
+              "國家，",
+              "離開",
+              "懷念",
+              "前往"
+            ],
+            "correctSequence": [
+              "離開",
+              "京城，",
+              "懷念",
+              "家鄉。"
+            ],
+            "explanation": "切忌直譯成「去國家」——這兩個字全是古今異義！",
+            "relatedTextId": "text_09"
+          }
+        ]
+      },
+      {
+        "id": "u02_l02",
+        "title": "古代物品與時間：兵、湯、秋、書",
+        "xpReward": 20,
+        "icon": "clock.fill",
+        "questions": [
+          {
+            "id": "q_u02_06",
+            "type": "multipleChoice",
+            "skillTag": "古今異義",
+            "prompt": "「此誠危急存亡之秋也」中的「秋」解作：",
+            "options": [
+              "秋天季節",
+              "關鍵時刻／時期",
+              "悲傷",
+              "收成"
+            ],
+            "correctIndex": 1,
+            "explanation": "《出師表》開頭必考字：「秋」＝時期、時刻！",
+            "relatedTextId": "text_06"
+          },
+          {
+            "id": "q_u02_07",
+            "type": "multipleChoice",
+            "skillTag": "古今異義",
+            "prompt": "成語「赴湯蹈火」中的「湯」指的是：",
+            "options": [
+              "喝的熱湯",
+              "滾燙的熱水",
+              "商湯王",
+              "湯匙"
+            ],
+            "correctIndex": 1,
+            "explanation": "文言「湯」是滾水、熱水（就像日語溫泉叫「湯」）。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u02_08",
+            "type": "matchPairs",
+            "skillTag": "古今異義",
+            "prompt": "配對古代詞語與正確意思：",
+            "pairs": [
+              {
+                "left": "兵（古義）",
+                "right": "兵器、武器"
+              },
+              {
+                "left": "湯（古義）",
+                "right": "滾水、熱水"
+              },
+              {
+                "left": "秋（古義）",
+                "right": "時期、時刻"
+              },
+              {
+                "left": "書（古義）",
+                "right": "書信、信件"
+              }
+            ],
+            "explanation": "看到「家書抵萬金」別以為是寄課本，古人寄「書」是指寄信！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u02_09",
+            "type": "clozeFill",
+            "skillTag": "範文填空",
+            "prompt": "補全《出師表》著名的危機開場句：",
+            "sentence": "此誠危急存亡之秋也。",
+            "blanks": [
+              "誠",
+              "秋"
+            ],
+            "options": [
+              "秋",
+              "冬",
+              "誠",
+              "信"
+            ],
+            "explanation": "「誠」＝確實、實在；「秋」＝時期、時刻。",
+            "relatedTextId": "text_06"
+          }
+        ]
+      },
+      {
+        "id": "u02_l03",
+        "title": "一詞多義：故、道、病",
+        "xpReward": 20,
+        "icon": "arrow.triangle.branch",
+        "questions": [
+          {
+            "id": "q_u02_10",
+            "type": "multipleChoice",
+            "skillTag": "一詞多義",
+            "prompt": "《論語》「君子病無能焉」中的「病」字解作：",
+            "options": [
+              "生病",
+              "擔心、憂慮",
+              "疲憊",
+              "批評"
+            ],
+            "correctIndex": 1,
+            "explanation": "「病無能」＝擔心自己沒有才能，是《論語》極常見的考點！",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u02_11",
+            "type": "multipleChoice",
+            "skillTag": "一詞多義",
+            "prompt": "《師說》「師道之不傳也久矣」的「道」解作：",
+            "options": [
+              "馬路",
+              "風尚、道理",
+              "說話",
+              "導引"
+            ],
+            "correctIndex": 1,
+            "explanation": "「師道」指從師求學的風尚與道理。",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u02_12",
+            "type": "multipleChoice",
+            "skillTag": "一詞多義",
+            "prompt": "《六國論》「故不戰而強弱勝負已判矣」中「故」字解作：",
+            "options": [
+              "舊的",
+              "故意",
+              "所以、因此",
+              "緣故"
+            ],
+            "correctIndex": 2,
+            "explanation": "放在句首帶出結論的「故」，大多解作連詞「所以、因此」。",
+            "relatedTextId": "text_10"
+          },
+          {
+            "id": "q_u02_13",
+            "type": "matchPairs",
+            "skillTag": "多義判斷",
+            "prompt": "把「故」的例句與意思配對：",
+            "pairs": [
+              {
+                "left": "溫故而知新",
+                "right": "舊的（知識）"
+              },
+              {
+                "left": "故不戰而強弱已判",
+                "right": "所以、因此"
+              },
+              {
+                "left": "廣故數言欲亡",
+                "right": "故意、特意"
+              },
+              {
+                "left": "問其故",
+                "right": "緣故、原因"
+              }
+            ],
+            "explanation": "同一個字放進不同位置，意思就完全不同——永遠要看語境！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u02_14",
+            "type": "wordOrder",
+            "skillTag": "語譯",
+            "prompt": "拼出「君子病無能焉」的正確語譯：",
+            "sourceText": "君子病無能焉",
+            "wordBank": [
+              "擔心",
+              "沒有才能。",
+              "生氣",
+              "君子",
+              "自己",
+              "生病"
+            ],
+            "correctSequence": [
+              "君子",
+              "擔心",
+              "自己",
+              "沒有才能。"
+            ],
+            "explanation": "「焉」作句尾語氣詞不譯，「病」必譯「擔心／憂慮」。",
+            "relatedTextId": "text_01"
+          }
+        ]
+      },
+      {
+        "id": "u02_l04",
+        "title": "史傳常客：顧、謝、信、絕",
+        "xpReward": 25,
+        "icon": "book.closed.fill",
+        "questions": [
+          {
+            "id": "q_u02_15",
+            "type": "multipleChoice",
+            "skillTag": "一詞多義",
+            "prompt": "《出師表》「三顧臣於草廬之中」的「顧」解作：",
+            "options": [
+              "回頭看",
+              "拜訪、探望",
+              "照顧",
+              "顧忌"
+            ],
+            "correctIndex": 1,
+            "explanation": "「三顧茅廬」的「顧」是拜訪，而「入門不顧」的「顧」是回頭看。",
+            "relatedTextId": "text_06"
+          },
+          {
+            "id": "q_u02_16",
+            "type": "multipleChoice",
+            "skillTag": "一詞多義",
+            "prompt": "《廉頗藺相如列傳》「至藺相如門謝罪」中「謝」解作：",
+            "options": [
+              "感謝",
+              "道歉、認錯",
+              "辭別",
+              "凋謝"
+            ],
+            "correctIndex": 1,
+            "explanation": "「負荊請罪、門謝罪」是指真誠道歉認錯。",
+            "relatedTextId": "text_05"
+          },
+          {
+            "id": "q_u02_17",
+            "type": "multipleChoice",
+            "skillTag": "一詞多義",
+            "prompt": "《勸學》「假舟楫者，非能水也，而絕江河」中「絕」解作：",
+            "options": [
+              "斷絕",
+              "非常",
+              "橫渡",
+              "絕望"
+            ],
+            "correctIndex": 2,
+            "explanation": "搭船橫過長江黃河，所以「絕」在江河前解作「橫渡」！",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u02_18",
+            "type": "matchPairs",
+            "skillTag": "史傳高頻詞",
+            "prompt": "把文言高頻詞配對到正確意思：",
+            "pairs": [
+              {
+                "left": "謝罪",
+                "right": "道歉、認錯"
+              },
+              {
+                "left": "三顧",
+                "right": "三次拜訪"
+              },
+              {
+                "left": "絕江河",
+                "right": "橫渡江河"
+              },
+              {
+                "left": "信然",
+                "right": "的確如此"
+              }
+            ],
+            "explanation": "記熟這組詞，讀《史記》《出師表》《勸學》順暢度翻倍！",
+            "relatedTextId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit_03",
+    "order": 3,
+    "title": "必考句式與詞類活用",
+    "subtitle": "判斷被動倒裝、使動意動、通假字",
+    "colorHex": "CE82FF",
+    "icon": "wand.and.stars",
+    "lessons": [
+      {
+        "id": "u03_l01",
+        "title": "判斷句與被動句",
+        "xpReward": 20,
+        "icon": "arrow.left.arrow.right",
+        "questions": [
+          {
+            "id": "q_u03_01",
+            "type": "multipleChoice",
+            "skillTag": "被動句",
+            "prompt": "《六國論》「為秦人積威之所劫」是哪種文言句式？",
+            "options": [
+              "判斷句",
+              "被動句（為……所……）",
+              "賓語前置句",
+              "省略句"
+            ],
+            "correctIndex": 1,
+            "explanation": "「為……所……」是經典被動結構，解作「被秦人積累的威勢所脅迫」。",
+            "relatedTextId": "text_10"
+          },
+          {
+            "id": "q_u03_02",
+            "type": "multipleChoice",
+            "skillTag": "判斷句",
+            "prompt": "以下哪一句屬於典型的文言判斷句？",
+            "options": [
+              "吾嘗終日而思矣",
+              "廉頗者，趙之良將也",
+              "蚓無爪牙之利",
+              "不亦惑乎"
+            ],
+            "correctIndex": 1,
+            "explanation": "「……者，……也」標誌明確，譯作「廉頗是趙國的優秀將領」。",
+            "relatedTextId": "text_05"
+          },
+          {
+            "id": "q_u03_03",
+            "type": "matchPairs",
+            "skillTag": "句式偵測",
+            "prompt": "把句式結構與它的翻譯標誌配對：",
+            "pairs": [
+              {
+                "left": "……者，……也",
+                "right": "是（判斷句）"
+              },
+              {
+                "left": "為……所……",
+                "right": "被……所……（被動）"
+              },
+              {
+                "left": "見……於……",
+                "right": "被……（被動）"
+              },
+              {
+                "left": "非……也",
+                "right": "不是……（否定判斷）"
+              }
+            ],
+            "explanation": "認得標誌詞，長難句一眼就能拆解成白話！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u03_04",
+            "type": "clozeFill",
+            "skillTag": "句式填空",
+            "prompt": "補全《師說》中「不拘於時」的被動介詞：",
+            "sentence": "不拘於時，學於余。",
+            "blanks": [
+              "於",
+              "余"
+            ],
+            "options": [
+              "余",
+              "乎",
+              "於",
+              "之"
+            ],
+            "explanation": "第一個「於」引出被動對象（「被時代風氣拘束」），第二個「於」解「向」。",
+            "relatedTextId": "text_07"
+          }
+        ]
+      },
+      {
+        "id": "u03_l02",
+        "title": "倒裝句：語序乾坤大挪移",
+        "xpReward": 25,
+        "icon": "arrow.uturn.left.circle.fill",
+        "questions": [
+          {
+            "id": "q_u03_05",
+            "type": "multipleChoice",
+            "skillTag": "倒裝句",
+            "prompt": "《岳陽樓記》「微斯人，吾誰與歸？」中「誰與歸」還原正常語序是：",
+            "options": [
+              "歸與誰",
+              "與誰歸",
+              "誰歸與",
+              "歸誰與"
+            ],
+            "correctIndex": 1,
+            "explanation": "疑問句中疑問代詞「誰」作介詞「與」的賓語，提前變為「誰與歸」。",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u03_06",
+            "type": "multipleChoice",
+            "skillTag": "定語後置",
+            "prompt": "《勸學》「蚓無爪牙之利，筋骨之強」應怎樣順暢語譯？",
+            "options": [
+              "蚯蚓沒有爪牙去利它",
+              "蚯蚓沒有鋒利的爪牙、強健的筋骨",
+              "蚯蚓爪牙很厲害",
+              "蚯蚓比爪牙更強"
+            ],
+            "correctIndex": 1,
+            "explanation": "「中心詞＋之＋形容詞」是定語後置，翻譯時把形容詞放回前面！",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u03_07",
+            "type": "wordOrder",
+            "skillTag": "語序還原",
+            "prompt": "把倒裝句「吾誰與歸？」還原成白話語譯：",
+            "sourceText": "微斯人，吾誰與歸？",
+            "wordBank": [
+              "這樣的人，",
+              "跟誰",
+              "他跟",
+              "如果沒有",
+              "我",
+              "歸向呢？",
+              "去哪裏"
+            ],
+            "correctSequence": [
+              "如果沒有",
+              "這樣的人，",
+              "我",
+              "跟誰",
+              "歸向呢？"
+            ],
+            "explanation": "「微」＝如果沒有；「誰與歸」＝與誰歸！",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u03_08",
+            "type": "multipleChoice",
+            "skillTag": "倒裝句",
+            "prompt": "《師說》「句讀之不知，惑之不解」屬於哪種倒裝？",
+            "options": [
+              "介詞結構後置",
+              "賓語前置（之字提賓）",
+              "主謂倒裝",
+              "判斷句"
+            ],
+            "correctIndex": 1,
+            "explanation": "正常語序是「不知句讀，不解惑」，加上「之」把賓語提前強調。",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u03_09",
+            "type": "matchPairs",
+            "skillTag": "倒裝類型",
+            "prompt": "配對例句與所屬的倒裝句型：",
+            "pairs": [
+              {
+                "left": "吾誰與歸",
+                "right": "賓語前置（疑問代詞）"
+              },
+              {
+                "left": "爪牙之利",
+                "right": "定語後置"
+              },
+              {
+                "left": "學於師",
+                "right": "狀語後置（於師學）"
+              },
+              {
+                "left": "句讀之不知",
+                "right": "賓語前置（「之」為標誌）"
+              }
+            ],
+            "explanation": "翻譯時先把語序「拉直」成白話習慣，就不會譯得怪腔怪調。",
+            "relatedTextId": null
+          }
+        ]
+      },
+      {
+        "id": "u03_l03",
+        "title": "詞類活用：使動與意動",
+        "xpReward": 25,
+        "icon": "sparkles.rectangle.stack.fill",
+        "questions": [
+          {
+            "id": "q_u03_10",
+            "type": "multipleChoice",
+            "skillTag": "詞類活用",
+            "prompt": "《廉頗藺相如列傳》「臣請完璧歸趙」中「完」字用法是：",
+            "options": [
+              "名詞",
+              "使動用法（使……完整）",
+              "意動用法（認為……完整）",
+              "副詞"
+            ],
+            "correctIndex": 1,
+            "explanation": "藺相如並不是說璧本身完整，而是「使和氏璧完整無缺地送回趙國」。",
+            "relatedTextId": "text_05"
+          },
+          {
+            "id": "q_u03_11",
+            "type": "multipleChoice",
+            "skillTag": "詞類活用",
+            "prompt": "《師說》「而恥學於師」中「恥」屬於哪種活用？",
+            "options": [
+              "使動用法",
+              "意動用法（以……為恥）",
+              "名詞作狀語",
+              "通假字"
+            ],
+            "correctIndex": 1,
+            "explanation": "表達「主觀認為某事可恥」就是意動用法，必譯「以……為恥」。",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u03_12",
+            "type": "multipleChoice",
+            "skillTag": "詞類活用",
+            "prompt": "《逍遙遊》「何不樹之於無何有之鄉」的「樹」活用為：",
+            "options": [
+              "樹木",
+              "種植（名詞作動詞）",
+              "樹立名聲",
+              "樹林"
+            ],
+            "correctIndex": 1,
+            "explanation": "名詞後直接帶賓語「之」，幾乎肯定作動詞「種植」。",
+            "relatedTextId": "text_03"
+          },
+          {
+            "id": "q_u03_13",
+            "type": "matchPairs",
+            "skillTag": "活用秒判",
+            "prompt": "把經典例句與正確譯法配對：",
+            "pairs": [
+              {
+                "left": "非能水也（勸學）",
+                "right": "不是會游泳（名作動）"
+              },
+              {
+                "left": "吾從而師之（師說）",
+                "right": "以他為老師（意動）"
+              },
+              {
+                "left": "先國家之急（史記）",
+                "right": "把國家危急放前面（意動）"
+              },
+              {
+                "left": "日削月割（六國論）",
+                "right": "一天天地削、一月月地割（名作狀）"
+              }
+            ],
+            "explanation": "看到詞性放在不尋常位置時，立刻檢查是否名詞作動詞、狀語或使／意動！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u03_14",
+            "type": "clozeFill",
+            "skillTag": "範文活用",
+            "prompt": "補全《六國論》中體現「名詞作狀語」的名句：",
+            "sentence": "日削月割，以趨於亡。",
+            "blanks": [
+              "日",
+              "月"
+            ],
+            "options": [
+              "月",
+              "歲",
+              "日",
+              "年"
+            ],
+            "explanation": "「日」「月」放在動詞前作狀語，譯作「一天天地、一月月地」。",
+            "relatedTextId": "text_10"
+          }
+        ]
+      },
+      {
+        "id": "u03_l04",
+        "title": "必背通假字速記",
+        "xpReward": 20,
+        "icon": "character.book.closed.fill",
+        "questions": [
+          {
+            "id": "q_u03_15",
+            "type": "multipleChoice",
+            "skillTag": "通假字",
+            "prompt": "《勸學》「君子生非異也，善假於物也」的「生」通哪個字？",
+            "options": [
+              "聲",
+              "性（天性）",
+              "勝",
+              "升"
+            ],
+            "correctIndex": 1,
+            "explanation": "《勸學》頭號必考通假字！「生」通「性」，指天生資質與本性。",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u03_16",
+            "type": "multipleChoice",
+            "skillTag": "通假字",
+            "prompt": "《岳陽樓記》「百廢具興」與「屬予作文以記之」的「具」「屬」分別通：",
+            "options": [
+              "巨、書",
+              "俱、囑",
+              "舉、主",
+              "據、束"
+            ],
+            "correctIndex": 1,
+            "explanation": "「具」通「俱」（全部、都）；「屬」通「囑」（囑託）。",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u03_17",
+            "type": "matchPairs",
+            "skillTag": "通假速配",
+            "prompt": "把通假字配對到它的本字：",
+            "pairs": [
+              {
+                "left": "知者利仁（知）",
+                "right": "智（智慧）"
+              },
+              {
+                "left": "傳道受業（受）",
+                "right": "授（傳授）"
+              },
+              {
+                "left": "患有所不闢（闢）",
+                "right": "避（躲避）"
+              },
+              {
+                "left": "不辯禮義（辯）",
+                "right": "辨（分辨）"
+              }
+            ],
+            "explanation": "考場解釋通假字公式：寫『通「X」，解作 Y』，穩拿滿分不失毫釐！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u03_18",
+            "type": "clozeFill",
+            "skillTag": "通假填空",
+            "prompt": "補全《勸學》兩個相連的通假字：",
+            "sentence": "雖有槁暴，不復挺者。",
+            "blanks": [
+              "有",
+              "暴"
+            ],
+            "options": [
+              "暴",
+              "曬",
+              "有",
+              "無"
+            ],
+            "explanation": "「有」通「又」，「暴」通「曝」（日曬）——雙通假連考超級熱門！",
+            "relatedTextId": "text_04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit_04",
+    "order": 4,
+    "title": "先秦經典衝刺",
+    "subtitle": "論語、孟子、莊子、荀子核心考點",
+    "colorHex": "FF9600",
+    "icon": "flame.fill",
+    "lessons": [
+      {
+        "id": "u04_l01",
+        "title": "《論仁論孝論君子》",
+        "xpReward": 20,
+        "icon": "sun.max.fill",
+        "questions": [
+          {
+            "id": "q_u04_01",
+            "type": "multipleChoice",
+            "skillTag": "字詞解釋",
+            "prompt": "「不仁者不可以久處約」中「約」字解作：",
+            "options": [
+              "約定",
+              "窮困、困厄",
+              "大概",
+              "簡約"
+            ],
+            "correctIndex": 1,
+            "explanation": "古今異義！沒有仁德的人不能長久處於窮困或安樂之中。",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u04_02",
+            "type": "multipleChoice",
+            "skillTag": "文意理解",
+            "prompt": "《論孝》中「犬馬皆能有養；不敬，何以別乎？」旨在強調孝順父母最重要的是：",
+            "options": [
+              "買昂貴食物",
+              "內心存有敬意",
+              "天天住在同屋",
+              "養寵物"
+            ],
+            "correctIndex": 1,
+            "explanation": "單純物質供養與飼養犬馬無異，必須心懷恭敬才算真正行孝。",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u04_03",
+            "type": "wordOrder",
+            "skillTag": "名句語譯",
+            "prompt": "拼出「君子成人之美，不成人之惡」的重點語譯：",
+            "sourceText": "君子成人之美，不成人之惡",
+            "wordBank": [
+              "成全",
+              "不促成",
+              "搶奪",
+              "君子",
+              "別人的好事，",
+              "別人的壞事。",
+              "批評"
+            ],
+            "correctSequence": [
+              "君子",
+              "成全",
+              "別人的好事，",
+              "不促成",
+              "別人的壞事。"
+            ],
+            "explanation": "「成」解作「成全、促成」，寫作引述極好！",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u04_04",
+            "type": "matchPairs",
+            "skillTag": "篇章對照",
+            "prompt": "把《論語》名句配對到所屬主題與重點：",
+            "pairs": [
+              {
+                "left": "克己復禮為仁",
+                "right": "論仁｜克制私慾回歸禮法"
+              },
+              {
+                "left": "事父母幾諫",
+                "right": "論孝｜委婉勸諫父母"
+              },
+              {
+                "left": "君子喻於義，小人喻於利",
+                "right": "論君子｜義利價值對比"
+              },
+              {
+                "left": "父母之年，不可不知也",
+                "right": "論孝｜體察父母年歲漸長"
+              }
+            ],
+            "explanation": "《論語》常考跨則比較，先把各句歸類入仁、孝、君子三大主題！",
+            "relatedTextId": "text_01"
+          },
+          {
+            "id": "q_u04_05",
+            "type": "clozeFill",
+            "skillTag": "背誦默寫",
+            "prompt": "補全君子與小人對比名句：",
+            "sentence": "君子坦蕩蕩，小人長戚戚。",
+            "blanks": [
+              "坦蕩蕩",
+              "長戚戚"
+            ],
+            "options": [
+              "長戚戚",
+              "喜洋洋",
+              "坦蕩蕩",
+              "憂心心"
+            ],
+            "explanation": "「坦蕩蕩」指心胸寬廣平靜，「長戚戚」指經常憂慮不安。",
+            "relatedTextId": "text_01"
+          }
+        ]
+      },
+      {
+        "id": "u04_l02",
+        "title": "《魚我所欲也》",
+        "xpReward": 20,
+        "icon": "scale.3d",
+        "questions": [
+          {
+            "id": "q_u04_06",
+            "type": "multipleChoice",
+            "skillTag": "論證手法",
+            "prompt": "孟子開篇以「魚與熊掌不可得兼」起筆，運用了甚麼手法？",
+            "options": [
+              "誇張",
+              "比喻論證（類比取捨）",
+              "反問",
+              "排比"
+            ],
+            "correctIndex": 1,
+            "explanation": "以捨魚取熊掌的日常選擇，生動類比「捨生而取義」的人生抉擇。",
+            "relatedTextId": "text_02"
+          },
+          {
+            "id": "q_u04_07",
+            "type": "multipleChoice",
+            "skillTag": "字詞解釋",
+            "prompt": "「嘑爾而與之，行道之人弗受」中「嘑爾」是指：",
+            "options": [
+              "笑著說",
+              "大聲呼喝的無禮樣子",
+              "哭泣",
+              "悄悄耳語"
+            ],
+            "correctIndex": 1,
+            "explanation": "「嘑爾」＝呼喝吆喝、輕蔑無禮的語氣，體現施捨者的不尊重。",
+            "relatedTextId": "text_02"
+          },
+          {
+            "id": "q_u04_08",
+            "type": "clozeFill",
+            "skillTag": "名句補全",
+            "prompt": "補全《魚我所欲也》的核心主張：",
+            "sentence": "生，亦我所欲也，義，亦我所欲也；二者不可得兼，舍生而取義者也。",
+            "blanks": [
+              "舍生",
+              "取義"
+            ],
+            "options": [
+              "取義",
+              "貪生",
+              "舍生",
+              "求利"
+            ],
+            "explanation": "「舍」通「捨」，全篇核心思想盡在「舍生而取義」五字！",
+            "relatedTextId": "text_02"
+          },
+          {
+            "id": "q_u04_09",
+            "type": "multipleChoice",
+            "skillTag": "主旨理解",
+            "prompt": "孟子提出「本心」是指甚麼？",
+            "options": [
+              "求生避死的動物本能",
+              "人人天生具備的羞惡之心／道義之心",
+              "追求高官厚祿的野心",
+              "忘記過去的記憶"
+            ],
+            "correctIndex": 1,
+            "explanation": "孟子認為「萬鍾不辯禮義而受之」就是因為受物慾蒙蔽而喪失「本心」。",
+            "relatedTextId": "text_02"
+          }
+        ]
+      },
+      {
+        "id": "u04_l03",
+        "title": "《逍遙遊》（節錄）",
+        "xpReward": 20,
+        "icon": "wind",
+        "questions": [
+          {
+            "id": "q_u04_10",
+            "type": "multipleChoice",
+            "skillTag": "內容理解",
+            "prompt": "惠子把「五石之瓠」打破，莊子批評他「拙於用大」，意思是：",
+            "options": [
+              "惠子不會種瓜",
+              "惠子受世俗用途局限，不懂得換個大格局發揮其大用",
+              "惠子力氣太小",
+              "葫蘆太輕"
+            ],
+            "correctIndex": 1,
+            "explanation": "莊子建議將大葫蘆當作「大樽」（腰舟）浮遊於江湖，打破狹隘實用觀。",
+            "relatedTextId": "text_03"
+          },
+          {
+            "id": "q_u04_11",
+            "type": "multipleChoice",
+            "skillTag": "字詞解釋",
+            "prompt": "「夫子固拙於用大矣」中的「固」和「拙」分別解作：",
+            "options": [
+              "堅固；聰明",
+              "實在／本來；笨拙、不善於",
+              "固執；偉大",
+              "故意；巧妙"
+            ],
+            "correctIndex": 1,
+            "explanation": "「固」＝實在、確實；「拙」＝笨拙、不擅長。",
+            "relatedTextId": "text_03"
+          },
+          {
+            "id": "q_u04_12",
+            "type": "wordOrder",
+            "skillTag": "語譯",
+            "prompt": "拼出《逍遙遊》結尾「何不樹之於無何有之鄉」的語譯：",
+            "sourceText": "何不樹之於無何有之鄉",
+            "wordBank": [
+              "把它種在",
+              "的地方呢？",
+              "賣給別人",
+              "為甚麼不",
+              "空曠無人",
+              "砍伐它"
+            ],
+            "correctSequence": [
+              "為甚麼不",
+              "把它種在",
+              "空曠無人",
+              "的地方呢？"
+            ],
+            "explanation": "「樹」名詞作動詞「種植」；「無何有之鄉」指虛無寂靜、空曠的地方。",
+            "relatedTextId": "text_03"
+          },
+          {
+            "id": "q_u04_13",
+            "type": "matchPairs",
+            "skillTag": "寓言寓意",
+            "prompt": "把《逍遙遊》的物象與象徵意義配對：",
+            "pairs": [
+              {
+                "left": "大瓠（五石葫蘆）",
+                "right": "世俗覺得太大沒用，其實可浮江湖"
+              },
+              {
+                "left": "不龜手之藥",
+                "right": "同樣事物，眼界不同價值懸殊"
+              },
+              {
+                "left": "大樹（樗）",
+                "right": "因「無用」反而免遭砍伐"
+              },
+              {
+                "left": "蓬之心",
+                "right": "比喻惠子心胸狹隘閉塞"
+              }
+            ],
+            "explanation": "2027 焦點！莊子全篇講的是「轉換視角、破除成見、追求心靈自由」。",
+            "relatedTextId": "text_03"
+          }
+        ]
+      },
+      {
+        "id": "u04_l04",
+        "title": "《勸學》（節錄）",
+        "xpReward": 25,
+        "icon": "graduationcap.fill",
+        "questions": [
+          {
+            "id": "q_u04_14",
+            "type": "multipleChoice",
+            "skillTag": "中心論點",
+            "prompt": "《勸學》開篇直接提出的中心論點是：",
+            "options": [
+              "學不可以已",
+              "君子不器",
+              "師者傳道",
+              "先天下之憂"
+            ],
+            "correctIndex": 0,
+            "explanation": "「學不可以已」——學習是不可以停止的，全文圍繞學習意義、作用與態度展開。",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u04_15",
+            "type": "multipleChoice",
+            "skillTag": "論證手法",
+            "prompt": "荀子比較「蚯蚓」和「螃蟹」（蚓無爪牙之利……蟹六跪而二螯），想強調哪個學習態度？",
+            "options": [
+              "累積",
+              "專心致志（用心一也 vs 用心躁也）",
+              "善假於物",
+              "廣交朋友"
+            ],
+            "correctIndex": 1,
+            "explanation": "蚯蚓雖弱但專心故能「上食埃土，下飲黃泉」；螃蟹雖強但浮躁故只能寄居蛇鱔之穴。",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u04_16",
+            "type": "clozeFill",
+            "skillTag": "經典對偶",
+            "prompt": "補全《勸學》必背比喻名句：",
+            "sentence": "不積跬步，無以至千里；不積小流，無以成江海。",
+            "blanks": [
+              "跬步",
+              "小流"
+            ],
+            "options": [
+              "小流",
+              "大山",
+              "跬步",
+              "高樓"
+            ],
+            "explanation": "「跬」音「傀」，指半步。兩句強調學習要點滴累積。",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u04_17",
+            "type": "multipleChoice",
+            "skillTag": "字詞解釋",
+            "prompt": "「君子生非異也，善假於物也」中「假」解作：",
+            "options": [
+              "虛假",
+              "藉助、利用",
+              "放假",
+              "原諒"
+            ],
+            "correctIndex": 1,
+            "explanation": "「假輿馬」「假舟楫」「假於物」一律解作「藉助」。",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u04_18",
+            "type": "matchPairs",
+            "skillTag": "三大分論點",
+            "prompt": "配對《勸學》名句與對應的學習道理：",
+            "pairs": [
+              {
+                "left": "青取之於藍，而青於藍",
+                "right": "學習可以改變並超越自己"
+              },
+              {
+                "left": "假舟楫者，而絕江河",
+                "right": "學習要善於藉助外物"
+              },
+              {
+                "left": "鍥而不捨，金石可鏤",
+                "right": "學習要持之以恆"
+              },
+              {
+                "left": "蟹六跪而二螯，用心躁也",
+                "right": "學習切忌浮躁，貴在專一"
+              }
+            ],
+            "explanation": "記熟這四條線索，《勸學》成為 2027 頭號熱門你也能穩操勝券！",
+            "relatedTextId": "text_04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit_05",
+    "order": 5,
+    "title": "史傳表議通關",
+    "subtitle": "廉藺、出師表、師說、六國論精華",
+    "colorHex": "FF4B4B",
+    "icon": "scroll.fill",
+    "lessons": [
+      {
+        "id": "u05_l01",
+        "title": "《廉頗藺相如列傳》",
+        "xpReward": 20,
+        "icon": "shield.fill",
+        "questions": [
+          {
+            "id": "q_u05_01",
+            "type": "multipleChoice",
+            "skillTag": "人物形象",
+            "prompt": "藺相如在「澠池之會」逼秦王擊缻，展現了他甚麼性格？",
+            "options": [
+              "貪生怕死",
+              "有勇有謀、誓死維護國家尊嚴",
+              "自私自利",
+              "盲目衝動"
+            ],
+            "correctIndex": 1,
+            "explanation": "秦王欺趙王鼓瑟，相如即以性命相脅逼秦王擊缻，不卑不亢護國體。",
+            "relatedTextId": "text_05"
+          },
+          {
+            "id": "q_u05_02",
+            "type": "multipleChoice",
+            "skillTag": "字詞解釋",
+            "prompt": "「相如因持璧卻立，倚柱」中的「因」和「卻」分別解作：",
+            "options": [
+              "因為；但是",
+              "於是；向後退",
+              "趁著；拒絕",
+              "原因；推辭"
+            ],
+            "correctIndex": 1,
+            "explanation": "《史記》敘事中「因」多解「於是、乘機」；「卻立」＝向後退著站立。",
+            "relatedTextId": "text_05"
+          },
+          {
+            "id": "q_u05_03",
+            "type": "wordOrder",
+            "skillTag": "主旨金句",
+            "prompt": "拼出藺相如解釋避讓廉頗的名句語譯：",
+            "sourceText": "先國家之急而後私仇也",
+            "wordBank": [
+              "危急",
+              "把私人恩怨",
+              "放棄國家",
+              "把國家的",
+              "放在前面，",
+              "放在後面。",
+              "報復廉頗"
+            ],
+            "correctSequence": [
+              "把國家的",
+              "危急",
+              "放在前面，",
+              "把私人恩怨",
+              "放在後面。"
+            ],
+            "explanation": "「先」「後」是意動用法，展現他以大局為重的胸襟。",
+            "relatedTextId": "text_05"
+          },
+          {
+            "id": "q_u05_04",
+            "type": "matchPairs",
+            "skillTag": "事件配對",
+            "prompt": "把經典成語配對到對應人物：",
+            "pairs": [
+              {
+                "left": "完璧歸趙",
+                "right": "藺相如智鬥秦王護璧"
+              },
+              {
+                "left": "負荊請罪",
+                "right": "廉頗勇於改過謝罪"
+              },
+              {
+                "left": "刎頸之交",
+                "right": "廉頗與藺相如和好同心"
+              },
+              {
+                "left": "澠池擊缻",
+                "right": "藺相如逼秦王回敬樂器"
+              }
+            ],
+            "explanation": "記清三大情節（完璧、澠池、負荊）及廉藺兩人性格的互補轉變！",
+            "relatedTextId": "text_05"
+          },
+          {
+            "id": "q_u05_05",
+            "type": "clozeFill",
+            "skillTag": "名句補全",
+            "prompt": "補全廉頗聞言後的經典反應：",
+            "sentence": "肉袒負荊，因賓客至藺相如門謝罪。",
+            "blanks": [
+              "負荊",
+              "謝罪"
+            ],
+            "options": [
+              "謝罪",
+              "決戰",
+              "負荊",
+              "持劍"
+            ],
+            "explanation": "脫衣露背背負荊條上門認錯，盡顯廉頗坦蕩知錯能改的品格。",
+            "relatedTextId": "text_05"
+          }
+        ]
+      },
+      {
+        "id": "u05_l02",
+        "title": "《出師表》",
+        "xpReward": 20,
+        "icon": "envelope.open.fill",
+        "questions": [
+          {
+            "id": "q_u05_06",
+            "type": "multipleChoice",
+            "skillTag": "古今異義",
+            "prompt": "「先帝不以臣卑鄙」中「卑鄙」的正確解釋是：",
+            "options": [
+              "品格惡劣無恥",
+              "身份低微、見識淺陋（謙詞）",
+              "膽小怕事",
+              "貧窮吝嗇"
+            ],
+            "correctIndex": 1,
+            "explanation": "超級高頻考點！古義中性謙詞，絕不是現代罵人的貶義詞。",
+            "relatedTextId": "text_06"
+          },
+          {
+            "id": "q_u05_07",
+            "type": "multipleChoice",
+            "skillTag": "古今異義",
+            "prompt": "「臨表涕零，不知所言」的「涕」字指的是：",
+            "options": [
+              "鼻涕",
+              "眼淚",
+              "汗水",
+              "口水"
+            ],
+            "correctIndex": 1,
+            "explanation": "文言「涕」＝眼淚，「涕零」即淚水落下。",
+            "relatedTextId": "text_06"
+          },
+          {
+            "id": "q_u05_08",
+            "type": "multipleChoice",
+            "skillTag": "寫作對象",
+            "prompt": "諸葛亮在《出師表》向後主劉禪提出的三項治國建議是：",
+            "options": [
+              "廣開言路、嚴明賞罰、親賢遠佞",
+              "加稅、擴軍、棄守成都",
+              "重用宦官、打壓老臣、放棄北伐",
+              "只讀詩書不管政事"
+            ],
+            "correctIndex": 0,
+            "explanation": "即「開張聖聽」「陟罰臧否，不宜異同」「親賢臣，遠小人」！",
+            "relatedTextId": "text_06"
+          },
+          {
+            "id": "q_u05_09",
+            "type": "matchPairs",
+            "skillTag": "古今對照",
+            "prompt": "配對《出師表》高頻陷阱詞與古義：",
+            "pairs": [
+              {
+                "left": "開張聖聽",
+                "right": "擴大、廣開聽聞"
+              },
+              {
+                "left": "痛恨於桓靈",
+                "right": "痛心與遺憾"
+              },
+              {
+                "left": "存亡之秋",
+                "right": "關鍵時刻"
+              },
+              {
+                "left": "庶竭駑鈍",
+                "right": "希望竭盡平庸才能"
+              }
+            ],
+            "explanation": "《出師表》最愛考詞解，這四組都是每年模擬卷常客。",
+            "relatedTextId": "text_06"
+          },
+          {
+            "id": "q_u05_10",
+            "type": "clozeFill",
+            "skillTag": "勸諫金句",
+            "prompt": "補全諸葛亮總結前漢興盛與後漢傾頹的原因：",
+            "sentence": "親賢臣，遠小人，此先漢所以興隆也。",
+            "blanks": [
+              "賢臣",
+              "小人"
+            ],
+            "options": [
+              "小人",
+              "將軍",
+              "賢臣",
+              "奸佞"
+            ],
+            "explanation": "「親賢遠佞」是全篇核心政治智慧！",
+            "relatedTextId": "text_06"
+          }
+        ]
+      },
+      {
+        "id": "u05_l03",
+        "title": "《師說》",
+        "xpReward": 20,
+        "icon": "person.2.fill",
+        "questions": [
+          {
+            "id": "q_u05_11",
+            "type": "multipleChoice",
+            "skillTag": "核心觀點",
+            "prompt": "韓愈在《師說》提出擇師的唯一標準是甚麼？",
+            "options": [
+              "年紀較大",
+              "官職較高",
+              "「道之所存，師之所存也」（懂道理者皆可為師）",
+              "家世顯赫"
+            ],
+            "correctIndex": 2,
+            "explanation": "打破貴賤長幼限制，只要先掌握道理的人就可以做老師。",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u05_12",
+            "type": "multipleChoice",
+            "skillTag": "論證手法",
+            "prompt": "韓愈比較「古之聖人」「今之眾人」「士大夫」「巫醫樂師百工」，主要運用了：",
+            "options": [
+              "比喻論證",
+              "對比論證",
+              "誇張",
+              "借代"
+            ],
+            "correctIndex": 1,
+            "explanation": "透過三重鮮明對比，有力諷刺當時士大夫「恥學於師」的壞風氣。",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u05_13",
+            "type": "clozeFill",
+            "skillTag": "開篇定義",
+            "prompt": "補全《師說》對老師職責的經典定義：",
+            "sentence": "師者，所以傳道受業解惑也。",
+            "blanks": [
+              "傳道",
+              "解惑"
+            ],
+            "options": [
+              "解惑",
+              "考試",
+              "傳道",
+              "讀書"
+            ],
+            "explanation": "「受」通「授」，傳授道理、教授學業、解答疑惑是老師三大職責。",
+            "relatedTextId": "text_07"
+          },
+          {
+            "id": "q_u05_14",
+            "type": "wordOrder",
+            "skillTag": "語譯",
+            "prompt": "拼出「弟子不必不如師，師不必賢於弟子」的語譯：",
+            "sourceText": "弟子不必不如師，師不必賢於弟子",
+            "wordBank": [
+              "不如老師，",
+              "比學生",
+              "必須",
+              "學生不一定",
+              "老師不一定",
+              "高明。",
+              "永遠"
+            ],
+            "correctSequence": [
+              "學生不一定",
+              "不如老師，",
+              "老師不一定",
+              "比學生",
+              "高明。"
+            ],
+            "explanation": "留意古義「不必」＝「不一定」（並非現代的「不需要」）。",
+            "relatedTextId": "text_07"
+          }
+        ]
+      },
+      {
+        "id": "u05_l04",
+        "title": "《六國論》",
+        "xpReward": 25,
+        "icon": "shield.lefthalf.filled",
+        "questions": [
+          {
+            "id": "q_u05_15",
+            "type": "multipleChoice",
+            "skillTag": "中心論點",
+            "prompt": "蘇洵在《六國論》開宗明義指出六國滅亡的根本原因是：",
+            "options": [
+              "兵力太弱",
+              "弊在賂秦（割地賄賂秦國）",
+              "氣候惡劣",
+              "沒有城牆"
+            ],
+            "correctIndex": 1,
+            "explanation": "「六國破滅，非兵不利，戰不善，弊在賂秦。」",
+            "relatedTextId": "text_10"
+          },
+          {
+            "id": "q_u05_16",
+            "type": "multipleChoice",
+            "skillTag": "寫作背景",
+            "prompt": "蘇洵寫《六國論》論戰國舊事，實際目的是想借古諷今提醒哪個朝代的統治者？",
+            "options": [
+              "秦朝",
+              "北宋（切勿對遼、西夏一味歲幣妥協）",
+              "漢朝",
+              "唐朝"
+            ],
+            "correctIndex": 1,
+            "explanation": "文末「而為秦人積威之所劫……無使為積威之所劫哉」，直接針砭北宋外交。",
+            "relatedTextId": "text_10"
+          },
+          {
+            "id": "q_u05_17",
+            "type": "clozeFill",
+            "skillTag": "比喻名句",
+            "prompt": "補全蘇洵形容割地賂秦就像用柴救火的名句：",
+            "sentence": "以地事秦，猶抱薪救火，薪不盡，火不滅。",
+            "blanks": [
+              "抱薪救火",
+              "不滅"
+            ],
+            "options": [
+              "不滅",
+              "自滅",
+              "抱薪救火",
+              "雪中送炭"
+            ],
+            "explanation": "比喻妥協賄賂只會助長秦國野心，反而加速自身滅亡。",
+            "relatedTextId": "text_10"
+          },
+          {
+            "id": "q_u05_18",
+            "type": "matchPairs",
+            "skillTag": "六國分論",
+            "prompt": "配對六國在《六國論》中的分類：",
+            "pairs": [
+              {
+                "left": "賂秦而力虧（韓、魏、楚）",
+                "right": "割地賄賂秦國，自削國力"
+              },
+              {
+                "left": "不賂者（齊）",
+                "right": "親附秦國而不助五國"
+              },
+              {
+                "left": "不賂者（燕）",
+                "right": "派荊軻刺秦，加速禍端"
+              },
+              {
+                "left": "不賂者（趙）",
+                "right": "錯殺良將李牧，自毀長城"
+              }
+            ],
+            "explanation": "記清「三國賂秦、三國不賂」的嚴密結構！",
+            "relatedTextId": "text_10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit_06",
+    "order": 6,
+    "title": "山水遊記與詩詞",
+    "subtitle": "西山、岳陽樓、唐詩三首、宋詞三首",
+    "colorHex": "00C2A8",
+    "icon": "mountain.2.fill",
+    "lessons": [
+      {
+        "id": "u06_l01",
+        "title": "《始得西山宴遊記》",
+        "xpReward": 20,
+        "icon": "leaf.fill",
+        "questions": [
+          {
+            "id": "q_u06_01",
+            "type": "multipleChoice",
+            "skillTag": "情感主線",
+            "prompt": "柳宗元開篇寫自己被貶永州「恆惴慄」，登上西山後心境轉變為：",
+            "options": [
+              "更為憤怒",
+              "心凝形釋，與萬化冥合（豁達超脫、忘懷得失）",
+              "只想回家睡覺",
+              "覺得風景很普通"
+            ],
+            "correctIndex": 1,
+            "explanation": "全文透過登西山前後的對比，寫出作者藉自然奇景獲得短暫的精神解脫。",
+            "relatedTextId": "text_08"
+          },
+          {
+            "id": "q_u06_02",
+            "type": "multipleChoice",
+            "skillTag": "寫作手法",
+            "prompt": "題目「始得」西山，柳宗元先寫遍遊其他小山，運用了甚麼手法？",
+            "options": [
+              "鋪墊與襯托（以一般山水襯西山之高聳怪特）",
+              "插敘",
+              "比喻",
+              "對偶"
+            ],
+            "correctIndex": 0,
+            "explanation": "前遊「以為凡是州之山水有異態者，皆我有也」，襯出真正見西山後「然後知吾嚮之未始遊」。",
+            "relatedTextId": "text_08"
+          },
+          {
+            "id": "q_u06_03",
+            "type": "clozeFill",
+            "skillTag": "抒情名句",
+            "prompt": "補全表現「物我兩忘」境界的關鍵句：",
+            "sentence": "心凝形釋，與萬化冥合。",
+            "blanks": [
+              "形釋",
+              "冥合"
+            ],
+            "options": [
+              "冥合",
+              "對立",
+              "形釋",
+              "神散"
+            ],
+            "explanation": "「形釋」＝形體似被釋放消融；「冥合」＝默契融合於自然。",
+            "relatedTextId": "text_08"
+          },
+          {
+            "id": "q_u06_04",
+            "type": "matchPairs",
+            "skillTag": "重點字詞",
+            "prompt": "配對《始得西山宴遊記》高頻難字：",
+            "pairs": [
+              {
+                "left": "惴慄",
+                "right": "憂懼不安"
+              },
+              {
+                "left": "施施而行",
+                "right": "慢慢地行走"
+              },
+              {
+                "left": "岈然窪然",
+                "right": "高凸與低凹的樣子"
+              },
+              {
+                "left": "特立",
+                "right": "高聳突出、不與他山同列"
+              }
+            ],
+            "explanation": "2027 頭號熱門！先熟讀字詞與「始得」的襯托作用，寫甚麼題目都穩陣。",
+            "relatedTextId": "text_08"
+          }
+        ]
+      },
+      {
+        "id": "u06_l02",
+        "title": "《岳陽樓記》",
+        "xpReward": 20,
+        "icon": "water.waves",
+        "questions": [
+          {
+            "id": "q_u06_05",
+            "type": "multipleChoice",
+            "skillTag": "寫景對比",
+            "prompt": "范仲淹描寫洞庭湖「霪雨霏霏」與「春和景明」兩幅景象，目的是襯托：",
+            "options": [
+              "天氣預報不準確",
+              "遷客騷人「以物喜、以己悲」的狹隘心境",
+              "岳陽樓需要裝修",
+              "漁夫捕魚辛苦"
+            ],
+            "correctIndex": 1,
+            "explanation": "藉兩種相反天氣寫出一般人受外物支配的情緒，從而反襯古仁人的曠達！",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u06_06",
+            "type": "multipleChoice",
+            "skillTag": "主題抱負",
+            "prompt": "哪一句最直接表達范仲淹以天下為己任的崇高政治抱負？",
+            "options": [
+              "浩浩湯湯，橫無際涯",
+              "先天下之憂而憂，後天下之樂而樂",
+              "春和景明，波瀾不驚",
+              "長煙一空，皓月千里"
+            ],
+            "correctIndex": 1,
+            "explanation": "「先憂後樂」也是寫作「家國責任」主題的頂級萬用金句。",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u06_07",
+            "type": "clozeFill",
+            "skillTag": "名句補全",
+            "prompt": "補全《岳陽樓記》千古名句：",
+            "sentence": "先天下之憂而憂，後天下之樂而樂。",
+            "blanks": [
+              "憂而憂",
+              "樂而樂"
+            ],
+            "options": [
+              "樂而樂",
+              "悲而悲",
+              "憂而憂",
+              "喜而喜"
+            ],
+            "explanation": "背熟上下聯，既助甲部默寫，又能套用卷二寫作！",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u06_08",
+            "type": "multipleChoice",
+            "skillTag": "字詞解釋",
+            "prompt": "「遷客騷人，多會於此」中的「遷客」和「騷人」是指：",
+            "options": [
+              "搬家客人與煩躁的人",
+              "被貶官員與失意文人",
+              "遊客與商人",
+              "士兵與詩童"
+            ],
+            "correctIndex": 1,
+            "explanation": "「遷」＝貶謫、降職；「騷人」源自屈原《離騷》，指文人詩客。",
+            "relatedTextId": "text_09"
+          },
+          {
+            "id": "q_u06_09",
+            "type": "matchPairs",
+            "skillTag": "景情配對",
+            "prompt": "配對《岳陽樓記》的兩組景與情：",
+            "pairs": [
+              {
+                "left": "霪雨霏霏、陰風怒號",
+                "right": "去國懷鄉，憂讒畏譏"
+              },
+              {
+                "left": "春和景明、沙鷗翔集",
+                "right": "心曠神怡，寵辱偕忘"
+              },
+              {
+                "left": "古仁人之心",
+                "right": "不以物喜，不以己悲"
+              },
+              {
+                "left": "微斯人，吾誰與歸",
+                "right": "期許自己並與滕子京共勉"
+              }
+            ],
+            "explanation": "記住這個「景→情→議」三層結構，任何分析題都能迎刃而解！",
+            "relatedTextId": "text_09"
+          }
+        ]
+      },
+      {
+        "id": "u06_l03",
+        "title": "《唐詩三首》精練",
+        "xpReward": 20,
+        "icon": "moon.stars.fill",
+        "questions": [
+          {
+            "id": "q_u06_10",
+            "type": "multipleChoice",
+            "skillTag": "詩意賞析",
+            "prompt": "王維〈山居秋暝〉「明月松間照，清泉石上流」最突出的寫景手法是：",
+            "options": [
+              "動靜結合、光影聲色襯托",
+              "誇張",
+              "倒敘",
+              "諷刺"
+            ],
+            "correctIndex": 0,
+            "explanation": "明月與松樹為靜、清泉流動為動，勾勒出幽靜清新的山居秋景，襯托詩人恬淡隱逸之志。",
+            "relatedTextId": "text_11"
+          },
+          {
+            "id": "q_u06_11",
+            "type": "multipleChoice",
+            "skillTag": "感情辨析",
+            "prompt": "李白〈月下獨酌〉其一中「舉杯邀明月，對影成三人」，表現了詩人怎樣的感情？",
+            "options": [
+              "熱鬧開心",
+              "表面狂放歡歌，實則排遣無人相知、孤獨寂寞之情",
+              "討厭夜晚",
+              "只愛喝悶酒"
+            ],
+            "correctIndex": 1,
+            "explanation": "2027 留意〈月下獨酌〉！樂景反襯深沉孤獨與對知音的渴求。",
+            "relatedTextId": "text_11"
+          },
+          {
+            "id": "q_u06_12",
+            "type": "multipleChoice",
+            "skillTag": "憂國情懷",
+            "prompt": "杜甫〈登樓〉「花近高樓傷客心，萬方多難此登臨」，「傷客心」運用了甚麼手法？",
+            "options": [
+              "以樂景寫哀情（繁花愈美愈襯出國難悲傷）",
+              "借代",
+              "排比",
+              "頂真"
+            ],
+            "correctIndex": 0,
+            "explanation": "近處春花繁茂與「萬方多難」對照，凸顯杜甫心繫蒼生國運的沉痛。",
+            "relatedTextId": "text_11"
+          },
+          {
+            "id": "q_u06_13",
+            "type": "matchPairs",
+            "skillTag": "唐詩對照",
+            "prompt": "配對三位詩人及對應的代表名句：",
+            "pairs": [
+              {
+                "left": "王維〈山居秋暝〉",
+                "right": "竹喧歸浣女，蓮動下漁舟"
+              },
+              {
+                "left": "李白〈月下獨酌〉",
+                "right": "我歌月徘徊，我舞影零亂"
+              },
+              {
+                "left": "杜甫〈登樓〉",
+                "right": "北極朝廷終不改，西山寇盜莫相侵"
+              },
+              {
+                "left": "杜甫〈登樓〉體裁",
+                "right": "七言律詩"
+              }
+            ],
+            "explanation": "掌握三首詩的體裁、核心手法與主旨感情，甲部詩歌題穩奪高分！",
+            "relatedTextId": "text_11"
+          },
+          {
+            "id": "q_u06_14",
+            "type": "wordOrder",
+            "skillTag": "詩句語譯",
+            "prompt": "拼出李白〈月下獨酌〉名句的白話語譯：",
+            "sourceText": "舉杯邀明月，對影成三人",
+            "wordBank": [
+              "邀請",
+              "對著身影",
+              "叫來朋友",
+              "舉起酒杯",
+              "天上明月，",
+              "便湊成了三個人。",
+              "立刻睡覺"
+            ],
+            "correctSequence": [
+              "舉起酒杯",
+              "邀請",
+              "天上明月，",
+              "對著身影",
+              "便湊成了三個人。"
+            ],
+            "explanation": "詩人與月、影作伴，笑中有淚，襯出無人相知的孤獨。",
+            "relatedTextId": "text_11"
+          }
+        ]
+      },
+      {
+        "id": "u06_l04",
+        "title": "《宋詞三首》精練",
+        "xpReward": 25,
+        "icon": "sparkles",
+        "questions": [
+          {
+            "id": "q_u06_15",
+            "type": "multipleChoice",
+            "skillTag": "豪放詞風",
+            "prompt": "蘇軾〈念奴嬌‧赤壁懷古〉中「羽扇綸巾，談笑間、檣櫓灰飛煙滅」寫的是哪位歷史人物？",
+            "options": [
+              "諸葛亮",
+              "周瑜",
+              "曹操",
+              "孫權"
+            ],
+            "correctIndex": 1,
+            "explanation": "超級常錯陷阱！這句寫的是儒雅從容、年少立功的周瑜，不是諸葛亮！",
+            "relatedTextId": "text_12"
+          },
+          {
+            "id": "q_u06_16",
+            "type": "multipleChoice",
+            "skillTag": "婉約詞風",
+            "prompt": "李清照〈聲聲慢〉開篇連用十四個疊字「尋尋覓覓，冷冷清清，悽悽慘慘戚戚」，作用是：",
+            "options": [
+              "湊字數",
+              "層層遞進寫出詞人由尋覓失落到內心無盡淒涼孤寂",
+              "表達喜悅",
+              "描寫天氣炎熱"
+            ],
+            "correctIndex": 1,
+            "explanation": "聲音迴環宛轉，將國破家亡、晚年漂泊的深重哀愁表現得淋漓盡致。",
+            "relatedTextId": "text_12"
+          },
+          {
+            "id": "q_u06_17",
+            "type": "multipleChoice",
+            "skillTag": "主旨理解",
+            "prompt": "辛棄疾〈青玉案‧元夕〉「眾裏尋他千百度，驀然回首，那人卻在，燈火闌珊處」，「那人」象徵：",
+            "options": [
+              "普通的路人",
+              "自甘淡泊、不隨波逐流的孤高品格（亦寄寓作者自身理想與報國之志）",
+              "賣燈籠的小販",
+              "皇帝"
+            ],
+            "correctIndex": 1,
+            "explanation": "2027 留意〈青玉案〉！熱鬧元宵反襯「燈火闌珊處」獨處的節操與堅持。",
+            "relatedTextId": "text_12"
+          },
+          {
+            "id": "q_u06_18",
+            "type": "clozeFill",
+            "skillTag": "詞句填空",
+            "prompt": "補全辛棄疾〈青玉案‧元夕〉千古絕句：",
+            "sentence": "驀然回首，那人卻在，燈火闌珊處。",
+            "blanks": [
+              "驀然",
+              "闌珊"
+            ],
+            "options": [
+              "闌珊",
+              "輝煌",
+              "驀然",
+              "偶然"
+            ],
+            "explanation": "「驀然」＝突然；「闌珊」＝零落稀疏。",
+            "relatedTextId": "text_12"
+          },
+          {
+            "id": "q_u06_19",
+            "type": "matchPairs",
+            "skillTag": "宋詞配對",
+            "prompt": "把三闋宋詞配對到對應的詞風與主題：",
+            "pairs": [
+              {
+                "left": "〈念奴嬌‧赤壁懷古〉",
+                "right": "豪放派｜懷古傷己、壯志未酬與曠達"
+              },
+              {
+                "left": "〈聲聲慢‧秋情〉",
+                "right": "婉約派｜國破家亡、漂泊晚年愁緒"
+              },
+              {
+                "left": "〈青玉案‧元夕〉",
+                "right": "豪放中有婉約｜反襯自守節操、孤高尋志"
+              },
+              {
+                "left": "〈念奴嬌〉「一尊還酹江月」",
+                "right": "藉祭月酒排遣人生如夢的感慨"
+              }
+            ],
+            "explanation": "記住周瑜≠諸葛亮，以及三闋詞各自的感情轉折！",
+            "relatedTextId": "text_12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit_07",
+    "order": 7,
+    "title": "卷一乙部實戰",
+    "subtitle": "課外文言猜字術＋白話文拿分公式",
+    "colorHex": "FFC800",
+    "icon": "bolt.fill",
+    "lessons": [
+      {
+        "id": "u07_l01",
+        "title": "課外文言猜字三招",
+        "xpReward": 20,
+        "icon": "eye.fill",
+        "questions": [
+          {
+            "id": "q_u07_01",
+            "type": "multipleChoice",
+            "skillTag": "猜字技巧",
+            "prompt": "讀課外文言遇上「鬻盾與矛」（鬻字不認識），最適合用哪招猜字？",
+            "options": [
+              "放棄整篇文章",
+              "看上下文語境（後面說「吾盾之堅」想人買）推斷為「賣」",
+              "隨便猜「打」",
+              "當作人名"
+            ],
+            "correctIndex": 1,
+            "explanation": "先看前後文情節＋再聯想形旁偏旁（鬻與粥相通，底部從鬲，本與煮/交易有關，結合情境即「賣」）。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_02",
+            "type": "multipleChoice",
+            "skillTag": "猜字技巧",
+            "prompt": "看到「但微頷之」中不認識「頷」，觀察它的形旁「頁」，最有可能與甚麼有關？",
+            "options": [
+              "水和船",
+              "頭部與臉面（頷＝下巴／點頭）",
+              "花草樹木",
+              "武器金屬"
+            ],
+            "correctIndex": 1,
+            "explanation": "「頁」字旁的字幾乎全部與頭部／臉面有關（顏、頂、額、項、頷）！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_03",
+            "type": "multipleChoice",
+            "skillTag": "高頻誤解",
+            "prompt": "課外文言看到「但手熟爾」「但聞人語響」的「但」，永遠優先代入：",
+            "options": [
+              "但是",
+              "只、只是、僅僅",
+              "大膽",
+              "擔心"
+            ],
+            "correctIndex": 1,
+            "explanation": "這招在 DSE 乙部文言每年至少救回 2 分！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_04",
+            "type": "matchPairs",
+            "skillTag": "偏旁猜義",
+            "prompt": "配對常見漢字偏旁與推測方向：",
+            "pairs": [
+              {
+                "left": "頁字旁（如頷、顧）",
+                "right": "頭部動作、看"
+              },
+              {
+                "left": "言字旁（如謂、諫）",
+                "right": "說話、勸告"
+              },
+              {
+                "left": "目字旁（如睨、瞰）",
+                "right": "眼睛、看的方式"
+              },
+              {
+                "left": "貝字旁（如賄、賈）",
+                "right": "錢財、買賣"
+              }
+            ],
+            "explanation": "偏旁推測＋組雙音詞＋上下文代入，零基礎也能讀懂七成課外文言！",
+            "relatedTextId": null
+          }
+        ]
+      },
+      {
+        "id": "u07_l02",
+        "title": "寓言人物與主旨推論",
+        "xpReward": 20,
+        "icon": "lightbulb.fill",
+        "questions": [
+          {
+            "id": "q_u07_05",
+            "type": "multipleChoice",
+            "skillTag": "寓言推論",
+            "prompt": "讀完《鄭人買履》中鄭人「寧信度，無自信也」，哪個成語最能概括其寓意？",
+            "options": [
+              "刻苦耐勞",
+              "墨守成規／迷信教條不顧實際",
+              "尊師重道",
+              "守信重諾"
+            ],
+            "correctIndex": 1,
+            "explanation": "寓言最後的對白或評語（「夫……」「君子曰……」），往往直接點明主旨。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_06",
+            "type": "multipleChoice",
+            "skillTag": "人物判斷",
+            "prompt": "《陳太丘與友期行》中「尊君在不？」的「不」字通哪個字？",
+            "options": [
+              "步",
+              "否（嗎）",
+              "補",
+              "布"
+            ],
+            "correctIndex": 1,
+            "explanation": "問句句尾出現「不」，一律先試讀為通假字「否」（嗎）！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_07",
+            "type": "multipleChoice",
+            "skillTag": "類比說理",
+            "prompt": "鄒忌以「妻私、妾畏、客求」向齊威王指出「王之蔽甚矣」，運用了甚麼說理方法？",
+            "options": [
+              "類比諷諫（由小見大）",
+              "人身攻擊",
+              "數據統計",
+              "強硬威脅"
+            ],
+            "correctIndex": 0,
+            "explanation": "由家庭私事類比國政，既顧及君王顏面又令道理難以反駁。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_08",
+            "type": "wordOrder",
+            "skillTag": "語譯練習",
+            "prompt": "拼出「但手熟爾」的正確白話語譯：",
+            "sourceText": "但手熟爾",
+            "wordBank": [
+              "手法",
+              "罷了。",
+              "很笨",
+              "只是",
+              "熟練",
+              "但是"
+            ],
+            "correctSequence": [
+              "只是",
+              "手法",
+              "熟練",
+              "罷了。"
+            ],
+            "explanation": "「但」＝只是；「爾」通「耳」＝罷了。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_09",
+            "type": "clozeFill",
+            "skillTag": "課外名句",
+            "prompt": "補全《自相矛盾》最後點出邏輯謬誤的句子：",
+            "sentence": "不可同世而立。",
+            "blanks": [
+              "同世",
+              "而立"
+            ],
+            "options": [
+              "而立",
+              "逃跑",
+              "同世",
+              "同時"
+            ],
+            "explanation": "世上沒有同時存在於世的「不可陷之盾」與「無不陷之矛」。",
+            "relatedTextId": null
+          }
+        ]
+      },
+      {
+        "id": "u07_l03",
+        "title": "白話主旨與修辭公式",
+        "xpReward": 20,
+        "icon": "text.magnifyingglass",
+        "questions": [
+          {
+            "id": "q_u07_10",
+            "type": "multipleChoice",
+            "skillTag": "主旨formula",
+            "prompt": "回答白話文「本文主旨是甚麼？」，必備的兩個要素是：",
+            "options": [
+              "字數與段數",
+              "內容事件＋作者情感／中心道理",
+              "修辭名稱＋作者生平",
+              "只抄第一段"
+            ],
+            "correctIndex": 1,
+            "explanation": "漏了「情感或道理」一定會失去一半分數！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_11",
+            "type": "multipleChoice",
+            "skillTag": "修辭賞析",
+            "prompt": "賞析比喻句時，以下哪一種寫法最容易拿 0 分？",
+            "options": [
+              "寫出本體與喻體",
+              "只空泛地寫「生動形象，吸引讀者」",
+              "結合文本寫出具體特點",
+              "連繫作者表達的感情"
+            ],
+            "correctIndex": 1,
+            "explanation": "「生動形象」只是套話，必須配合文章具體事物特徵才有分。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_12",
+            "type": "matchPairs",
+            "skillTag": "描寫手法",
+            "prompt": "把句子配對到對應的人物描寫手法：",
+            "pairs": [
+              {
+                "left": "「你先走，別管我。」",
+                "right": "語言描寫"
+              },
+              {
+                "left": "他緊握雙拳，轉身離去",
+                "right": "動作描寫"
+              },
+              {
+                "left": "他眉頭緊鎖，目光黯淡",
+                "right": "神態描寫"
+              },
+              {
+                "left": "他心想這次一定糟了",
+                "right": "心理描寫"
+              }
+            ],
+            "explanation": "答題時寫明『透過……描寫，可見他……的性格』，穩穩取分！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_13",
+            "type": "clozeFill",
+            "skillTag": "答題模板",
+            "prompt": "補全主旨答題萬用模板：",
+            "sentence": "本文透過記敘事件，抒發了作者的情感與道理。",
+            "blanks": [
+              "記敘事件",
+              "情感與道理"
+            ],
+            "options": [
+              "情感與道理",
+              "隨便猜測",
+              "記敘事件",
+              "抄寫修辭"
+            ],
+            "explanation": "每次做完白話閱讀都默念一次，考場絕不走寶！",
+            "relatedTextId": null
+          }
+        ]
+      },
+      {
+        "id": "u07_l04",
+        "title": "結構過渡與開放題搶分",
+        "xpReward": 25,
+        "icon": "checkmark.seal.fill",
+        "questions": [
+          {
+            "id": "q_u07_14",
+            "type": "multipleChoice",
+            "skillTag": "結構作用",
+            "prompt": "問某中間段落的結構作用，只寫「承上啟下」四個字為何會失分？",
+            "options": [
+              "字太醜",
+              "沒有具體寫出「承接了上文甚麼」及「開啟了下文甚麼」",
+              "應該寫成英文",
+              "中間段沒有結構作用"
+            ],
+            "correctIndex": 1,
+            "explanation": "一定要寫實具體內容，閱卷員才能確認你真的看懂段落脈絡。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_15",
+            "type": "multipleChoice",
+            "skillTag": "開放題",
+            "prompt": "回答「你同意作者看法嗎？試結合生活經歷說明。」時，最忌諱：",
+            "options": [
+              "清楚表態立場",
+              "舉一個具體生活例子",
+              "空喊大道理而不寫任何生活經歷",
+              "最後一句扣題總結"
+            ],
+            "correctIndex": 2,
+            "explanation": "題目寫明的要求（「結合生活經歷」）漏答即扣例證分！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_16",
+            "type": "wordOrder",
+            "skillTag": "PEEL結構",
+            "prompt": "排列 4 分開放題的穩陣答題步驟：",
+            "sourceText": "開放題穩3四步曲",
+            "wordBank": [
+              "簡述核心理由",
+              "扣題總結",
+              "整段抄原文",
+              "明確表態立場",
+              "舉出具體生活例子",
+              "兩邊含糊"
+            ],
+            "correctSequence": [
+              "明確表態立場",
+              "簡述核心理由",
+              "舉出具體生活例子",
+              "扣題總結"
+            ],
+            "explanation": "立場清晰＋具體生活例子＝乙部開放題提款機！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u07_17",
+            "type": "multipleChoice",
+            "skillTag": "時間分配",
+            "prompt": "卷一總時間 90 分鐘（甲部 30%、乙部 70%），哪個分配最聰明？",
+            "options": [
+              "甲部做 60 分鐘，乙部剩 30 分鐘",
+              "甲部約 25–30 分鐘，乙部約 60 分鐘，卡題即先跳過",
+              "整場只做白話文",
+              "全部用來查字"
+            ],
+            "correctIndex": 1,
+            "explanation": "先保乙部大比重，遇到想三分鐘都不懂的題目先打星號留到最後。",
+            "relatedTextId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unit_08",
+    "order": 8,
+    "title": "卷二寫作拿穩3",
+    "subtitle": "審題立意避離題、結構與萬用金句",
+    "colorHex": "2B70C9",
+    "icon": "pencil.and.outline",
+    "lessons": [
+      {
+        "id": "u08_l01",
+        "title": "審題防偏題五檢查",
+        "xpReward": 20,
+        "icon": "target",
+        "questions": [
+          {
+            "id": "q_u08_01",
+            "type": "multipleChoice",
+            "skillTag": "審題核心",
+            "prompt": "題目是「一次讓我重新認識自己的經歷」，哪兩個關鍵詞最絕不能漏？",
+            "options": [
+              "「我」與「的」",
+              "「一次」與「重新認識自己」",
+              "「讓」與「經歷」",
+              "隨便寫兩次旅行也可以"
+            ],
+            "correctIndex": 1,
+            "explanation": "只寫一件具體事件，並要清楚交代「從前以為……→現在發現……」的轉變！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_02",
+            "type": "multipleChoice",
+            "skillTag": "避免離題",
+            "prompt": "雙概念題目（如「得與失」「當科技遇上傳統」），穩 3 策略是：",
+            "options": [
+              "只寫第一個字，完全略過第二個字",
+              "兩者兼顧，重點剖析彼此的關聯與取捨",
+              "花五百字寫故事背景",
+              "背誦一篇無關文章改頭換面"
+            ],
+            "correctIndex": 1,
+            "explanation": "漏了任何一邊，內容分與立意分都會被大幅壓低！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_03",
+            "type": "matchPairs",
+            "skillTag": "文體對照",
+            "prompt": "把題目字眼與最穩陣的寫作文體配對：",
+            "pairs": [
+              {
+                "left": "談談你對……的看法",
+                "right": "議論文"
+              },
+              {
+                "left": "記一件最難忘的事",
+                "right": "記敘抒情文"
+              },
+              {
+                "left": "借一樣身邊物件抒懷",
+                "right": "借物寄情散文"
+              },
+              {
+                "left": "「遲到」「重逢」等概念詞",
+                "right": "可議可記，選最熟拿手體裁"
+              }
+            ],
+            "explanation": "動筆前花 5–8 分鐘列好大綱，比亂衝一千字安全十倍！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_04",
+            "type": "clozeFill",
+            "skillTag": "防偏題檢查",
+            "prompt": "補全審題黃金提醒：",
+            "sentence": "首段明確點題，每段至少扣題一次，尾段重申並昇華。",
+            "blanks": [
+              "點題",
+              "昇華"
+            ],
+            "options": [
+              "昇華",
+              "堆砌",
+              "點題",
+              "離題"
+            ],
+            "explanation": "貫穿首中尾的扣題意識，是守住 Level 3 底線的最強護盾。",
+            "relatedTextId": null
+          }
+        ]
+      },
+      {
+        "id": "u08_l02",
+        "title": "議論文五段萬用結構",
+        "xpReward": 20,
+        "icon": "list.number",
+        "questions": [
+          {
+            "id": "q_u08_05",
+            "type": "multipleChoice",
+            "skillTag": "段落策略",
+            "prompt": "為何建議每段第一句都寫清楚「主題句」？",
+            "options": [
+              "可以騙字數",
+              "閱卷員改卷極快，能一眼看清你的結構與論點脈絡",
+              "可以不用舉例子",
+              "比較像文言文"
+            ],
+            "correctIndex": 1,
+            "explanation": "結構清晰是穩 3 甚至衝 4 的關鍵加分項！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_06",
+            "type": "wordOrder",
+            "skillTag": "五段架構",
+            "prompt": "排列「穩 3 議論文五段萬用框架」次序：",
+            "sourceText": "議論文五段黃金序",
+            "wordBank": [
+              "古今論據段一",
+              "簡短駁論或反思",
+              "離題敘事",
+              "開門見山亮立場",
+              "生活論據段二",
+              "總結昇華重申立場",
+              "突然放棄立場"
+            ],
+            "correctSequence": [
+              "開門見山亮立場",
+              "古今論據段一",
+              "生活論據段二",
+              "簡短駁論或反思",
+              "總結昇華重申立場"
+            ],
+            "explanation": "五段結構整齊飽滿，字數輕鬆達標 800 字以上！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_07",
+            "type": "multipleChoice",
+            "skillTag": "駁論技巧",
+            "prompt": "第四段加入「誠然，有人認為……然而……」有甚麼好處？",
+            "options": [
+              "顯示自己立場不堅定",
+              "補充另一角度與限制條件，體現思辨深度",
+              "可以省掉結論段",
+              "把字數減半"
+            ],
+            "correctIndex": 1,
+            "explanation": "成熟的議論不會走極端，懂回應反方觀點更能拿高分。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_08",
+            "type": "multipleChoice",
+            "skillTag": "寫作避雷",
+            "prompt": "寫議論文時最忌諱的做法是：",
+            "options": [
+              "引用十二篇範文作例證",
+              "整篇只有口號與空話，沒有具體分析與例子",
+              "首尾呼應",
+              "清晰分段"
+            ],
+            "correctIndex": 1,
+            "explanation": "必須「論點＋解釋＋具體例子＋扣題小結」，才言之有物。",
+            "relatedTextId": null
+          }
+        ]
+      },
+      {
+        "id": "u08_l03",
+        "title": "記敘抒情細節轉折",
+        "xpReward": 20,
+        "icon": "heart.text.square.fill",
+        "questions": [
+          {
+            "id": "q_u08_09",
+            "type": "multipleChoice",
+            "skillTag": "記敘避雷",
+            "prompt": "怎樣避免記敘文寫成毫無感情的「流水帳」？",
+            "options": [
+              "寫從早上七點起床到晚上睡覺的所有行程",
+              "集中精雕一件有誤解、轉折、細節與對話的小事",
+              "用越多成語越好",
+              "把結局寫成夢醒了"
+            ],
+            "correctIndex": 1,
+            "explanation": "事件不在大，而在於細節真實與情感轉變自然動人。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_10",
+            "type": "multipleChoice",
+            "skillTag": "細節加分",
+            "prompt": "寫「遲到」讓父母等待時，哪句描寫比「爸媽等了我很久，我很後悔」更有感染力？",
+            "options": [
+              "飯菜早就冷透了，父親卻還戴著老花眼鏡，盯著牆上的鐘一聲不吭。",
+              "爸爸媽媽非常生氣地罵我。",
+              "時間過得真快啊。",
+              "我以後不會再遲到了。"
+            ],
+            "correctIndex": 0,
+            "explanation": "具體視覺細節（冷透的飯菜、老花眼鏡、盯著鐘）比直接喊口號動人十倍！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_11",
+            "type": "wordOrder",
+            "skillTag": "情感轉折",
+            "prompt": "排列記敘抒情文的三段轉折弧線：",
+            "sourceText": "記敘文情感線",
+            "wordBank": [
+              "具體事件觸發轉折",
+              "領悟並昇華珍惜",
+              "強行說大道理",
+              "最初的誤解或忽略",
+              "動作與對白細節",
+              "流水帳記瑣事"
+            ],
+            "correctSequence": [
+              "最初的誤解或忽略",
+              "具體事件觸發轉折",
+              "動作與對白細節",
+              "領悟並昇華珍惜"
+            ],
+            "explanation": "有了「誤解→觸動→頓悟」的起伏，文章立刻有了溫度與靈魂。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_12",
+            "type": "matchPairs",
+            "skillTag": "寫作技巧",
+            "prompt": "把寫作手法配對到效果：",
+            "pairs": [
+              {
+                "left": "五感細節描寫",
+                "right": "令畫面立體真實，避免空洞"
+              },
+              {
+                "left": "借物寄情（如舊傘）",
+                "right": "以物件貫穿全文，首尾呼應"
+              },
+              {
+                "left": "心理與動作對照",
+                "right": "寫出人物內心掙扎與外冷內熱"
+              },
+              {
+                "left": "結尾昇華",
+                "right": "從小事提煉普遍的人生感悟"
+              }
+            ],
+            "explanation": "記住：寫親情或成長題，選一件真正見過、摸過的日常小物件最真摯！",
+            "relatedTextId": null
+          }
+        ]
+      },
+      {
+        "id": "u08_l04",
+        "title": "萬用範文金句實戰",
+        "xpReward": 25,
+        "icon": "quote.opening",
+        "questions": [
+          {
+            "id": "q_u08_13",
+            "type": "multipleChoice",
+            "skillTag": "金句配對",
+            "prompt": "論述「逆境自強、豁達面對低谷」時，哪句引用最貼切？",
+            "options": [
+              "一蓑煙雨任平生（蘇軾）",
+              "春眠不覺曉",
+              "魚，我所欲也",
+              "師道之不傳也久矣"
+            ],
+            "correctIndex": 0,
+            "explanation": "蘇軾《定風波》「一蓑煙雨任平生」極適合逆境與豁達主題。",
+            "relatedTextId": "text_12"
+          },
+          {
+            "id": "q_u08_14",
+            "type": "multipleChoice",
+            "skillTag": "金句配對",
+            "prompt": "論述「累積堅持、拒絕半途而廢」時，以下哪組最適合？",
+            "options": [
+              "《勸學》：不積跬步，無以至千里／鍥而不捨，金石可鏤",
+              "《山居秋暝》：清泉石上流",
+              "《出師表》：臨表涕零",
+              "《六國論》：以地事秦"
+            ],
+            "correctIndex": 0,
+            "explanation": "《勸學》金句堪稱寫作百搭王，學習、習慣、成長、夢想全適用！",
+            "relatedTextId": "text_04"
+          },
+          {
+            "id": "q_u08_15",
+            "type": "multipleChoice",
+            "skillTag": "金句配對",
+            "prompt": "寫「科技與傳統」時，哪一句能精準帶出『工具為翼，人的判斷為本』？",
+            "options": [
+              "工欲善其事，必先利其器",
+              "舉杯邀明月",
+              "冷冷清清，悽悽慘慘戚戚",
+              "肉袒負荊"
+            ],
+            "correctIndex": 0,
+            "explanation": "點出「利其器」同時強調掌控工具的人，立意成熟穩健。",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_16",
+            "type": "matchPairs",
+            "skillTag": "主題金句",
+            "prompt": "把四大寫作主題配對到最佳範文金句：",
+            "pairs": [
+              {
+                "left": "修身反省",
+                "right": "君子求諸己，小人求諸人"
+              },
+              {
+                "left": "家國責任",
+                "right": "先天下之憂而憂，後天下之樂而樂"
+              },
+              {
+                "left": "親情珍惜",
+                "right": "父母之年，不可不知也"
+              },
+              {
+                "left": "人生取捨",
+                "right": "魚，我所欲也；熊掌，亦我所欲也"
+              }
+            ],
+            "explanation": "把十二篇範文金句活用到卷二，讀寫連動效率最高！",
+            "relatedTextId": null
+          },
+          {
+            "id": "q_u08_17",
+            "type": "clozeFill",
+            "skillTag": "金句補全",
+            "prompt": "補全辛棄疾最適合寫「追尋真情與理想」的結尾名句：",
+            "sentence": "眾裏尋他千百度，驀然回首，那人卻在，燈火闌珊處。",
+            "blanks": [
+              "千百度",
+              "闌珊處"
+            ],
+            "options": [
+              "闌珊處",
+              "熱鬧處",
+              "千百度",
+              "一兩次"
+            ],
+            "explanation": "這句用於結尾昇華，文采與意境即時加分！",
+            "relatedTextId": "text_12"
+          }
+        ]
+      }
+    ]
+  }
+]

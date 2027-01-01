@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "lex_01",
+    "word": "之",
+    "category": "虛詞",
+    "jyutping": "zi1",
+    "pinyin": "zhī",
+    "senses": [
+      {
+        "meaning": "代詞：他、她、它、這",
+        "pos": "代詞",
+        "example": "學而時習之（《論語》）",
+        "exampleTranslation": "學習並時常溫習它（學過的知識）。"
+      },
+      {
+        "meaning": "結構助詞：的",
+        "pos": "助詞",
+        "example": "先帝之殊遇（《出師表》）",
+        "exampleTranslation": "先帝特別的厚待。"
+      },
+      {
+        "meaning": "動詞：往、去、到",
+        "pos": "動詞",
+        "example": "送孟浩然之廣陵（《黃鶴樓送孟浩然之廣陵》）",
+        "exampleTranslation": "送孟浩然前往廣陵。"
+      },
+      {
+        "meaning": "助詞：取消句子獨立性，不譯",
+        "pos": "助詞",
+        "example": "師道之不傳也久矣（《師說》）",
+        "exampleTranslation": "從師求學的風尚沒有流傳已經很久了（「之」放在主語和謂語之間，不譯）。"
+      }
+    ],
+    "trapTip": "口訣：動詞後多數是代詞；名詞之間多數是「的」；地點前多數解作「往、去」；主謂之間通常不譯！"
+  },
+  {
+    "id": "lex_02",
+    "word": "乎",
+    "category": "虛詞",
+    "jyutping": "fu4",
+    "pinyin": "hū",
+    "senses": [
+      {
+        "meaning": "語氣詞：表疑問，相當於「嗎、呢」",
+        "pos": "語氣詞",
+        "example": "不亦說乎？（《論語》）",
+        "exampleTranslation": "不也是很愉快嗎？"
+      },
+      {
+        "meaning": "語氣詞：表感嘆，相當於「啊、呀」",
+        "pos": "語氣詞",
+        "example": "浩浩乎如馮虛御風（《前赤壁賦》）",
+        "exampleTranslation": "多麼浩蕩啊，像凌空駕風而行。"
+      },
+      {
+        "meaning": "介詞：相當於「於」，解作「在、對、比」",
+        "pos": "介詞",
+        "example": "生乎吾前（《師說》）",
+        "exampleTranslation": "出生在我之前。"
+      }
+    ],
+    "trapTip": "放在句尾通常是「嗎／呢／啊」；放在句中動詞後，十有八九當作「於」來譯！"
+  },
+  {
+    "id": "lex_03",
+    "word": "者",
+    "category": "虛詞",
+    "jyutping": "ze2",
+    "pinyin": "zhě",
+    "senses": [
+      {
+        "meaning": "代詞：……的人／事物／情況",
+        "pos": "代詞",
+        "example": "仁者安仁，知者利仁（《論語》）",
+        "exampleTranslation": "有仁德的人安守仁德，有智慧的人利用仁德。"
+      },
+      {
+        "meaning": "語氣詞：用在判斷句主語後，表停頓或提示",
+        "pos": "語氣詞",
+        "example": "師者，所以傳道受業解惑也（《師說》）",
+        "exampleTranslation": "老師，是用來傳授道理、教授學業、解答疑惑的人。"
+      },
+      {
+        "meaning": "助詞：定語後置標誌，放在名詞與形容詞之間",
+        "pos": "助詞",
+        "example": "求人可使報秦者（《廉頗藺相如列傳》）",
+        "exampleTranslation": "尋找可以派去回覆秦國的人。"
+      }
+    ],
+    "trapTip": "見到「……者，……也」就立刻鎖定是判斷句，翻譯時加一個「是」字即可！"
+  },
+  {
+    "id": "lex_04",
+    "word": "也",
+    "category": "虛詞",
+    "jyutping": "jaa5",
+    "pinyin": "yě",
+    "senses": [
+      {
+        "meaning": "語氣詞：用在句尾表判斷或肯定",
+        "pos": "語氣詞",
+        "example": "魚，我所欲也（《魚我所欲也》）",
+        "exampleTranslation": "魚，是我所喜愛的東西。"
+      },
+      {
+        "meaning": "語氣詞：用在句尾表陳述、感嘆",
+        "pos": "語氣詞",
+        "example": "甚矣，汝之不惠也！（《愚公移山》）",
+        "exampleTranslation": "你太不聰明了！（加強感嘆語氣）"
+      },
+      {
+        "meaning": "語氣詞：用在句中表停頓，舒緩語氣",
+        "pos": "語氣詞",
+        "example": "師道之不傳也久矣（《師說》）",
+        "exampleTranslation": "從師學習的風尚沒有流傳已經很久了。"
+      }
+    ],
+    "trapTip": "千萬不要把文言的「也」譯成白話的「也（also）」！文言表示「也、同樣」的是「亦」。"
+  },
+  {
+    "id": "lex_05",
+    "word": "其",
+    "category": "虛詞",
+    "jyutping": "kei4",
+    "pinyin": "qí",
+    "senses": [
+      {
+        "meaning": "代詞：他的、她的、它的、他們的",
+        "pos": "代詞",
+        "example": "君子恥其言而過其行（《論語》）",
+        "exampleTranslation": "君子以自己的言論超過自己的行動為恥。"
+      },
+      {
+        "meaning": "代詞：那、那個、這",
+        "pos": "代詞",
+        "example": "其隙也，則施施而行（《始得西山宴遊記》）",
+        "exampleTranslation": "在那些空閒的時候，就慢步走去。"
+      },
+      {
+        "meaning": "副詞：表反詰或推測，相當於「難道、大概」",
+        "pos": "副詞",
+        "example": "其孰能譏之乎？（《遊褒禪山記》）",
+        "exampleTranslation": "難道誰還能譏笑他嗎？"
+      },
+      {
+        "meaning": "副詞：表祈使、期望，相當於「一定、希望」",
+        "pos": "副詞",
+        "example": "吾其還也（《燭之武退秦師》）",
+        "exampleTranslation": "我們還是回去吧。"
+      }
+    ],
+    "trapTip": "後面跟名詞多數解「他的／那」；後面跟動詞或疑問詞，常解「大概／難道」。"
+  },
+  {
+    "id": "lex_06",
+    "word": "以",
+    "category": "虛詞",
+    "jyutping": "ji5",
+    "pinyin": "yǐ",
+    "senses": [
+      {
+        "meaning": "介詞：用、拿、憑藉",
+        "pos": "介詞",
+        "example": "以五百金為壽（《鴻門宴》）",
+        "exampleTranslation": "用五百金作為祝壽的禮物。"
+      },
+      {
+        "meaning": "介詞：因為、由於",
+        "pos": "介詞",
+        "example": "不以物喜，不以己悲（《岳陽樓記》）",
+        "exampleTranslation": "不因為外物好壞而高興，不因為自己得失而悲傷。"
+      },
+      {
+        "meaning": "連詞：來、用來（表目的）",
+        "pos": "連詞",
+        "example": "屬予作文以記之（《岳陽樓記》）",
+        "exampleTranslation": "囑託我寫篇文章來記述這件事。"
+      },
+      {
+        "meaning": "動詞：認為（常見於「以為」）",
+        "pos": "動詞",
+        "example": "老臣以媼為長安君計短也（《觸龍說趙太后》）",
+        "exampleTranslation": "老臣認為太后替長安君打算得太短淺了。"
+      }
+    ],
+    "trapTip": "把「以」代入「用、因為、來、認為」四個詞試讀，通順那個通常就是答案！"
+  },
+  {
+    "id": "lex_07",
+    "word": "而",
+    "category": "虛詞",
+    "jyutping": "ji4",
+    "pinyin": "ér",
+    "senses": [
+      {
+        "meaning": "連詞：表並列（又、並且）",
+        "pos": "連詞",
+        "example": "蟹六跪而二螯（《勸學》）",
+        "exampleTranslation": "螃蟹有六隻腳和兩隻鉗。"
+      },
+      {
+        "meaning": "連詞：表轉折（卻、但是）",
+        "pos": "連詞",
+        "example": "青，取之於藍，而青於藍（《勸學》）",
+        "exampleTranslation": "靛青從藍草中提取，卻比藍草更藍。"
+      },
+      {
+        "meaning": "連詞：表順承（就、然後、接著）",
+        "pos": "連詞",
+        "example": "學而時習之（《論語》）",
+        "exampleTranslation": "學習並時常溫習它。"
+      },
+      {
+        "meaning": "連詞：表修飾（地、著），連接狀語與動詞",
+        "pos": "連詞",
+        "example": "吾嘗跂而望矣（《勸學》）",
+        "exampleTranslation": "我曾經踮起腳尖來遠望。"
+      }
+    ],
+    "trapTip": "考試最愛考「而」的轉折用法（「卻、但是」），前後意思相反時一定要譯出轉折！"
+  },
+  {
+    "id": "lex_08",
+    "word": "於",
+    "category": "虛詞",
+    "jyutping": "jyu1",
+    "pinyin": "yú",
+    "senses": [
+      {
+        "meaning": "介詞：在、到、從",
+        "pos": "介詞",
+        "example": "生於憂患，死於安樂（《孟子》）",
+        "exampleTranslation": "在憂患中得以生存，在安樂中趨於滅亡。"
+      },
+      {
+        "meaning": "介詞：比（用於比較）",
+        "pos": "介詞",
+        "example": "冰，水為之，而寒於水（《勸學》）",
+        "exampleTranslation": "冰是水凝結成的，卻比水更寒冷。"
+      },
+      {
+        "meaning": "介詞：被（用於被動句）",
+        "pos": "介詞",
+        "example": "不拘於時，學於余（《師說》）",
+        "exampleTranslation": "不被時代風氣拘束，向我學習。"
+      },
+      {
+        "meaning": "介詞：對、向、給",
+        "pos": "介詞",
+        "example": "君子喻於義（《論語》）",
+        "exampleTranslation": "君子對於道義十分明白。"
+      }
+    ],
+    "trapTip": "「形容詞＋於＋名詞」一定是比較，譯作「比」；動詞後見「於」常表「在／向／被」。"
+  },
+  {
+    "id": "lex_09",
+    "word": "乃",
+    "category": "虛詞",
+    "jyutping": "naai5",
+    "pinyin": "nǎi",
+    "senses": [
+      {
+        "meaning": "副詞：於是、就、才",
+        "pos": "副詞",
+        "example": "乃設九賓禮於廷（《廉頗藺相如列傳》）",
+        "exampleTranslation": "於是秦王在朝廷上設下九賓之禮。"
+      },
+      {
+        "meaning": "副詞：竟然、居然",
+        "pos": "副詞",
+        "example": "問今是何世，乃不知有漢（《桃花源記》）",
+        "exampleTranslation": "問現在是甚麼朝代，竟然不知道有漢朝。"
+      },
+      {
+        "meaning": "動詞：是（表判斷）",
+        "pos": "動詞",
+        "example": "當立者乃公子扶蘇（《陳涉世家》）",
+        "exampleTranslation": "應當立為君主的是公子扶蘇。"
+      },
+      {
+        "meaning": "代詞：你的",
+        "pos": "代詞",
+        "example": "家祭無忘告乃翁（《示兒》）",
+        "exampleTranslation": "祭祖時不要忘記告訴你的父親。"
+      }
+    ],
+    "trapTip": "「乃」常與現代「乃（是）」混淆，但 DSE 文言中出現頻率最高的是「才／於是／竟然」！"
+  },
+  {
+    "id": "lex_10",
+    "word": "則",
+    "category": "虛詞",
+    "jyutping": "zak1",
+    "pinyin": "zé",
+    "senses": [
+      {
+        "meaning": "連詞：就、那麼（表承接或假設）",
+        "pos": "連詞",
+        "example": "學而不思則罔（《論語》）",
+        "exampleTranslation": "只學習不思考就會迷惑。"
+      },
+      {
+        "meaning": "連詞：卻、可是（表轉折）",
+        "pos": "連詞",
+        "example": "於其身也，則恥師焉（《師說》）",
+        "exampleTranslation": "對於他自己呢，卻以從師學習為恥。"
+      },
+      {
+        "meaning": "動詞：效法、學習",
+        "pos": "動詞",
+        "example": "唯天為大，唯堯則之（《論語》）",
+        "exampleTranslation": "只有天最偉大，只有堯能效法它。"
+      }
+    ],
+    "trapTip": "「則」九成是「就／那麼」，但遇到像《師說》前後態度相反時，記得轉譯成「卻」！"
+  },
+  {
+    "id": "lex_11",
+    "word": "為",
+    "category": "虛詞",
+    "jyutping": "wai4 / wai6",
+    "pinyin": "wéi / wèi",
+    "senses": [
+      {
+        "meaning": "動詞：做、作為、變成（讀 wai4）",
+        "pos": "動詞",
+        "example": "冰，水為之（《勸學》）",
+        "exampleTranslation": "冰是水凝結而成的。"
+      },
+      {
+        "meaning": "動詞：是（表判斷，讀 wai4）",
+        "pos": "動詞",
+        "example": "此為何若人？（《公輸》）",
+        "exampleTranslation": "這是個怎麼樣的人？"
+      },
+      {
+        "meaning": "介詞：被（常見「為……所……」，讀 wai4）",
+        "pos": "介詞",
+        "example": "為秦人積威之所劫（《六國論》）",
+        "exampleTranslation": "被秦國積累下來的威勢所脅迫。"
+      },
+      {
+        "meaning": "介詞：替、給、為了（讀 wai6）",
+        "pos": "介詞",
+        "example": "為宮室之美（《魚我所欲也》）",
+        "exampleTranslation": "為了住宅的華美。"
+      }
+    ],
+    "trapTip": "粵語讀 wai4（成為、作為、被）與 wai6（為了、替）能幫你秒分意思！"
+  },
+  {
+    "id": "lex_12",
+    "word": "焉",
+    "category": "虛詞",
+    "jyutping": "jin1",
+    "pinyin": "yān",
+    "senses": [
+      {
+        "meaning": "兼詞：相當於「於之」（在這裡／從這裏／對他）",
+        "pos": "兼詞",
+        "example": "積土成山，風雨興焉（《勸學》）",
+        "exampleTranslation": "堆積泥土成高山，風雨就會在那裏興起。"
+      },
+      {
+        "meaning": "語氣詞：用在句尾表陳述或感嘆，不譯",
+        "pos": "語氣詞",
+        "example": "君子病無能焉（《論語》）",
+        "exampleTranslation": "君子只擔心自己沒有才能。"
+      },
+      {
+        "meaning": "代詞：疑問代詞，哪裏、怎麼",
+        "pos": "代詞",
+        "example": "且焉置土石？（《愚公移山》）",
+        "exampleTranslation": "況且把泥土石頭放到哪裏去？"
+      }
+    ],
+    "trapTip": "放在動詞或「興、生、出」等字後，試著換成「在那裏」；放在句首或動詞前則多解「怎麼／哪裏」。"
+  },
+  {
+    "id": "lex_13",
+    "word": "且",
+    "category": "虛詞",
+    "jyutping": "ce2",
+    "pinyin": "qiě",
+    "senses": [
+      {
+        "meaning": "連詞：而且、並且",
+        "pos": "連詞",
+        "example": "貧且賤焉，恥也（《論語》）",
+        "exampleTranslation": "既貧窮又卑賤，這是可恥的。"
+      },
+      {
+        "meaning": "副詞：將要、快要",
+        "pos": "副詞",
+        "example": "年且九十（《愚公移山》）",
+        "exampleTranslation": "年紀快要九十歲了。"
+      },
+      {
+        "meaning": "副詞：姑且、暫且",
+        "pos": "副詞",
+        "example": "且放白鹿青崖間（《夢遊天姥吟留別》）",
+        "exampleTranslation": "姑且把白鹿放牧在青翠山崖間。"
+      }
+    ],
+    "trapTip": "看到數字前面的「且」（如「年且九十」），意思一定是「將近、快要」！"
+  },
+  {
+    "id": "lex_14",
+    "word": "若",
+    "category": "虛詞",
+    "jyutping": "joek6",
+    "pinyin": "ruò",
+    "senses": [
+      {
+        "meaning": "連詞：如果、假如",
+        "pos": "連詞",
+        "example": "若能以吳越之眾與中國抗衡（《赤壁之戰》）",
+        "exampleTranslation": "如果能夠憑吳越的兵力與中原抗衡。"
+      },
+      {
+        "meaning": "動詞：像、好像",
+        "pos": "動詞",
+        "example": "萬里赴戎機，關山度若飛（《木蘭辭》）",
+        "exampleTranslation": "跨過重重關山像飛一樣快。"
+      },
+      {
+        "meaning": "代詞：你、你的",
+        "pos": "代詞",
+        "example": "若屬皆且為所虜（《鴻門宴》）",
+        "exampleTranslation": "你們這些人都將要被他俘虜。"
+      }
+    ],
+    "trapTip": "對話中出現「若」，要特別警覺它是不是第二人稱代詞「你」，而非「如果」！"
+  },
+  {
+    "id": "lex_15",
+    "word": "因",
+    "category": "虛詞",
+    "jyutping": "jan1",
+    "pinyin": "yīn",
+    "senses": [
+      {
+        "meaning": "副詞：於是、就",
+        "pos": "副詞",
+        "example": "相如因持璧卻立（《廉頗藺相如列傳》）",
+        "exampleTranslation": "藺相如於是拿著和氏璧向後退立。"
+      },
+      {
+        "meaning": "介詞：趁著、藉著",
+        "pos": "介詞",
+        "example": "因利乘便（《過秦論》）",
+        "exampleTranslation": "趁著有利的形勢。"
+      },
+      {
+        "meaning": "動詞：沿襲、依靠",
+        "pos": "動詞",
+        "example": "因人成事（《毛遂自薦》）",
+        "exampleTranslation": "依靠別人來完成事情。"
+      }
+    ],
+    "trapTip": "敘事文《史記》裏的「因」，絕大多數解作「於是、趁機」，少數才是「因為」！"
+  },
+  {
+    "id": "lex_16",
+    "word": "遂",
+    "category": "虛詞",
+    "jyutping": "seoi6",
+    "pinyin": "suì",
+    "senses": [
+      {
+        "meaning": "副詞：於是、就",
+        "pos": "副詞",
+        "example": "遂至承天寺尋張懷民（《記承天寺夜遊》）",
+        "exampleTranslation": "於是到承天寺找張懷民。"
+      },
+      {
+        "meaning": "副詞：終於、最終",
+        "pos": "副詞",
+        "example": "遂迷，不復得路（《桃花源記》）",
+        "exampleTranslation": "最終迷失了方向，再也找不到原路。"
+      },
+      {
+        "meaning": "動詞：成功、實現",
+        "pos": "動詞",
+        "example": "功成名遂",
+        "exampleTranslation": "功業完成，名聲得以實現。"
+      }
+    ],
+    "trapTip": "在記敘文或山水遊記中看到「遂」，直接代入「於是」或「終於」通常都通順。"
+  },
+  {
+    "id": "lex_17",
+    "word": "所",
+    "category": "虛詞",
+    "jyutping": "so2",
+    "pinyin": "suǒ",
+    "senses": [
+      {
+        "meaning": "助詞：放在動詞前構成名詞短語「……的（東西／人）」",
+        "pos": "助詞",
+        "example": "魚，我所欲也（《魚我所欲也》）",
+        "exampleTranslation": "魚，是我所喜愛的東西。"
+      },
+      {
+        "meaning": "固定結構「所以」：用來……的方法／原因",
+        "pos": "連詞",
+        "example": "師者，所以傳道受業解惑也（《師說》）",
+        "exampleTranslation": "老師，是用來傳授道理、教授學業、解答疑惑的人。"
+      },
+      {
+        "meaning": "固定結構「為……所……」：表示被動",
+        "pos": "助詞",
+        "example": "不者，若屬皆且為所虜（《鴻門宴》）",
+        "exampleTranslation": "不然的話，你們都將被他俘虜。"
+      }
+    ],
+    "trapTip": "超級陷阱！文言「所以」很少解作現代的「因此」，多數解作「用來……的」或「……的原因」！"
+  },
+  {
+    "id": "lex_18",
+    "word": "與",
+    "category": "虛詞",
+    "jyutping": "jyu5 / jyu6",
+    "pinyin": "yǔ / yù",
+    "senses": [
+      {
+        "meaning": "介詞／連詞：和、跟、同",
+        "pos": "連詞",
+        "example": "與君離別意（《送杜少府之任蜀州》）",
+        "exampleTranslation": "我和你離別的心意。"
+      },
+      {
+        "meaning": "動詞：親附、結交（亦可解「給予」）",
+        "pos": "動詞",
+        "example": "與贏而不助五國也（《六國論》）",
+        "exampleTranslation": "親附秦國而不幫助其他五國。"
+      },
+      {
+        "meaning": "動詞：參與（讀 jyu6）",
+        "pos": "動詞",
+        "example": "昔者仲尼與於蜡賓（《禮記》）",
+        "exampleTranslation": "從前孔子參與祭祀做陪客。"
+      },
+      {
+        "meaning": "語氣詞：通「歟」，嗎、呢",
+        "pos": "語氣詞",
+        "example": "可得聞與？（《孟子》）",
+        "exampleTranslation": "可以聽聽嗎？"
+      }
+    ],
+    "trapTip": "「與贏而不助五國」中「與」解作「親附、結交」——這是《六國論》超級高頻考點！"
+  },
+  {
+    "id": "lex_19",
+    "word": "走",
+    "category": "古今異義",
+    "jyutping": "zau2",
+    "pinyin": "zǒu",
+    "senses": [
+      {
+        "meaning": "古義：跑、逃跑",
+        "pos": "動詞",
+        "example": "雙兔傍地走（《木蘭辭》）",
+        "exampleTranslation": "兩隻兔子貼著地面奔跑。"
+      },
+      {
+        "meaning": "古義：逃走、敗逃",
+        "pos": "動詞",
+        "example": "老翁逾牆走（《石壕吏》）",
+        "exampleTranslation": "老翁翻過牆壁逃跑。"
+      }
+    ],
+    "trapTip": "文言的「走」是跑（粵語保留了「走佬」「快走」的意思！），文言的「行走、步行」是「行」或「步」。"
+  },
+  {
+    "id": "lex_20",
+    "word": "兵",
+    "category": "古今異義",
+    "jyutping": "bing1",
+    "pinyin": "bīng",
+    "senses": [
+      {
+        "meaning": "古義：兵器、武器",
+        "pos": "名詞",
+        "example": "短兵相接",
+        "exampleTranslation": "手持短兵器互相交戰。"
+      },
+      {
+        "meaning": "古義：軍隊、士兵（後起義）",
+        "pos": "名詞",
+        "example": "兵敗如山倒",
+        "exampleTranslation": "軍隊潰敗如山崩塌。"
+      },
+      {
+        "meaning": "古義：戰爭、軍事",
+        "pos": "名詞",
+        "example": "兵者，國之大事（《孫子兵法》）",
+        "exampleTranslation": "戰爭是國家的重大事務。"
+      }
+    ],
+    "trapTip": "「棄甲曳兵」千萬別譯成「拖著士兵」，而是「拖著兵器（武器）」！"
+  },
+  {
+    "id": "lex_21",
+    "word": "去",
+    "category": "古今異義",
+    "jyutping": "heoi3",
+    "pinyin": "qù",
+    "senses": [
+      {
+        "meaning": "古義：離開",
+        "pos": "動詞",
+        "example": "去國懷鄉（《岳陽樓記》）",
+        "exampleTranslation": "離開京城，懷念家鄉。"
+      },
+      {
+        "meaning": "古義：距離",
+        "pos": "動詞",
+        "example": "相去復幾許（《古詩十九首》）",
+        "exampleTranslation": "彼此相距又有多遠呢。"
+      },
+      {
+        "meaning": "古義：捨棄、除掉",
+        "pos": "動詞",
+        "example": "君子去仁，惡乎成名？（《論語》）",
+        "exampleTranslation": "君子捨棄了仁德，怎麼能成就名聲？"
+      }
+    ],
+    "trapTip": "現代「去」是前往某地；文言「去」是「離開」！想說「前往」要用「之／適／往」。"
+  },
+  {
+    "id": "lex_22",
+    "word": "亡",
+    "category": "古今異義",
+    "jyutping": "mong4 / mou4",
+    "pinyin": "wáng / wú",
+    "senses": [
+      {
+        "meaning": "逃跑、逃亡",
+        "pos": "動詞",
+        "example": "今亡亦死，舉大計亦死（《陳涉世家》）",
+        "exampleTranslation": "現在逃跑也是死，起義也是死。"
+      },
+      {
+        "meaning": "滅亡、喪失",
+        "pos": "動詞",
+        "example": "亡羊補牢",
+        "exampleTranslation": "丟失了羊後再修補羊圈。"
+      },
+      {
+        "meaning": "通假字：通「無」，沒有（讀 mou4）",
+        "pos": "動詞",
+        "example": "河曲智叟亡以應（《愚公移山》）",
+        "exampleTranslation": "河曲的智叟沒有話可以回答。"
+      }
+    ],
+    "trapTip": "「亡」不一定是死亡！「亡羊」是丟失，「逃亡」是跑，「亡以應」更是通「無」！"
+  },
+  {
+    "id": "lex_23",
+    "word": "湯",
+    "category": "古今異義",
+    "jyutping": "tong1",
+    "pinyin": "tāng",
+    "senses": [
+      {
+        "meaning": "古義：熱水、滾水",
+        "pos": "名詞",
+        "example": "赴湯蹈火",
+        "exampleTranslation": "跳入滾水，踏入烈火（比喻不畏艱險）。"
+      },
+      {
+        "meaning": "專名：商湯（商朝開國君主）",
+        "pos": "專有名詞",
+        "example": "禹、湯罪己，其興也勃焉（《左傳》）",
+        "exampleTranslation": "夏禹和商湯責備自己，他們的國家就興盛起來。"
+      }
+    ],
+    "trapTip": "文言「湯」不是羅宋湯或老火湯，而是「滾燙的熱水」！（就像現代「溫泉」日文寫「湯」）。"
+  },
+  {
+    "id": "lex_24",
+    "word": "秋",
+    "category": "古今異義",
+    "jyutping": "cau1",
+    "pinyin": "qiū",
+    "senses": [
+      {
+        "meaning": "古義：時期、時刻",
+        "pos": "名詞",
+        "example": "此誠危急存亡之秋也（《出師表》）",
+        "exampleTranslation": "這實在是國家危急存亡的關鍵時刻。"
+      },
+      {
+        "meaning": "季節：秋天",
+        "pos": "名詞",
+        "example": "空山新雨後，天氣晚來秋（《山居秋暝》）",
+        "exampleTranslation": "空曠的山野剛下過雨，傍晚時天氣充滿秋意。"
+      }
+    ],
+    "trapTip": "《出師表》經典陷阱：「危急存亡之秋」的「秋」不是秋天，而是「時刻／關頭」！"
+  },
+  {
+    "id": "lex_25",
+    "word": "卑鄙",
+    "category": "古今異義",
+    "jyutping": "bei1 pei2",
+    "pinyin": "bēi bǐ",
+    "senses": [
+      {
+        "meaning": "古義：身份低微，見識淺陋（中性謙詞）",
+        "pos": "形容詞",
+        "example": "先帝不以臣卑鄙（《出師表》）",
+        "exampleTranslation": "先帝不認為我身份低微、見識淺陋。"
+      },
+      {
+        "meaning": "今義：品德惡劣、不光明磊落（貶義）",
+        "pos": "形容詞",
+        "example": "（現代用法）手段卑鄙",
+        "exampleTranslation": "（不可套用入《出師表》！）"
+      }
+    ],
+    "trapTip": "諸葛亮不是罵自己「無恥」！古人說「卑鄙」純粹指「地位卑微、見識淺陋」的謙辭。"
+  },
+  {
+    "id": "lex_26",
+    "word": "涕",
+    "category": "古今異義",
+    "jyutping": "tai3",
+    "pinyin": "tì",
+    "senses": [
+      {
+        "meaning": "古義：眼淚",
+        "pos": "名詞",
+        "example": "臨表涕零，不知所言（《出師表》）",
+        "exampleTranslation": "面對這份奏表流下眼淚，不知道該說甚麼。"
+      },
+      {
+        "meaning": "動詞：流淚、哭泣",
+        "pos": "動詞",
+        "example": "垂涕而道（《史記》）",
+        "exampleTranslation": "流著眼淚傾訴。"
+      }
+    ],
+    "trapTip": "千萬別笑諸葛亮「流鼻涕」！文言的「涕」是「眼淚」，鼻涕反而叫「泗」或「洟」。"
+  },
+  {
+    "id": "lex_27",
+    "word": "痛恨",
+    "category": "古今異義",
+    "jyutping": "tung3 han6",
+    "pinyin": "tòng hèn",
+    "senses": [
+      {
+        "meaning": "古義：痛心和遺憾",
+        "pos": "動詞",
+        "example": "未嘗不歎息痛恨於桓、靈也（《出師表》）",
+        "exampleTranslation": "未曾不為漢桓帝、漢靈帝（的失誤）而嘆息、痛心和遺憾。"
+      }
+    ],
+    "trapTip": "「恨」在文言中多數是「遺憾、惋惜」，程度比現代的「仇恨」輕得多！"
+  },
+  {
+    "id": "lex_28",
+    "word": "開張",
+    "category": "古今異義",
+    "jyutping": "hoi1 zoeng1",
+    "pinyin": "kāi zhāng",
+    "senses": [
+      {
+        "meaning": "古義：擴大、發揚（光大）",
+        "pos": "動詞",
+        "example": "誠宜開張聖聽（《出師表》）",
+        "exampleTranslation": "實在應該廣泛地聽取各方的意見。"
+      }
+    ],
+    "trapTip": "「開張聖聽」絕不是「商店開張」！是指「擴大、廣開」君主的聽聞。"
+  },
+  {
+    "id": "lex_29",
+    "word": "交通",
+    "category": "古今異義",
+    "jyutping": "gaau1 tung1",
+    "pinyin": "jiāo tōng",
+    "senses": [
+      {
+        "meaning": "古義：交錯相通",
+        "pos": "動詞",
+        "example": "阡陌交通，雞犬相聞（《桃花源記》）",
+        "exampleTranslation": "田間小路交錯相通，雞鳴狗叫的聲音彼此聽得見。"
+      }
+    ],
+    "trapTip": "古義「交＋通」各自成詞，即「交錯相通」，並非指巴士地鐵等交通工具！"
+  },
+  {
+    "id": "lex_30",
+    "word": "妻子",
+    "category": "古今異義",
+    "jyutping": "cai1 zi2",
+    "pinyin": "qī zǐ",
+    "senses": [
+      {
+        "meaning": "古義：妻子和兒女（兩個名詞）",
+        "pos": "名詞",
+        "example": "率妻子邑人來此絕境（《桃花源記》）",
+        "exampleTranslation": "帶領妻子、兒女和同鄉來到這個與世隔絕的地方。"
+      }
+    ],
+    "trapTip": "DSE 古今異義王牌！「妻」是老婆，「子」是子女，兩者合起來不是單指「老婆」！"
+  },
+  {
+    "id": "lex_31",
+    "word": "微",
+    "category": "古今異義",
+    "jyutping": "mei4",
+    "pinyin": "wēi",
+    "senses": [
+      {
+        "meaning": "如果沒有、不是",
+        "pos": "副詞",
+        "example": "微斯人，吾誰與歸？（《岳陽樓記》）",
+        "exampleTranslation": "如果沒有這樣的人，我還能歸向誰呢？"
+      },
+      {
+        "meaning": "細小、微弱",
+        "pos": "形容詞",
+        "example": "見微知著",
+        "exampleTranslation": "見到細微的跡象就能知道發展趨勢。"
+      },
+      {
+        "meaning": "暗暗地、悄悄地",
+        "pos": "副詞",
+        "example": "微聞有鼠作作索索（《口技》）",
+        "exampleTranslation": "隱約聽見有老鼠窸窣作響。"
+      }
+    ],
+    "trapTip": "《岳陽樓記》壓軸金句「微斯人」的「微」是「如果沒有」，千萬別譯作「微不足道的人」！"
+  },
+  {
+    "id": "lex_32",
+    "word": "故",
+    "category": "一詞多義",
+    "jyutping": "gu3",
+    "pinyin": "gù",
+    "senses": [
+      {
+        "meaning": "名詞：緣故、原因",
+        "pos": "名詞",
+        "example": "扶蘇以數諫故，上使外將兵（《陳涉世家》）",
+        "exampleTranslation": "扶蘇因為屢次進諫的緣故，皇上派他到外面帶兵。"
+      },
+      {
+        "meaning": "連詞：所以、因此",
+        "pos": "連詞",
+        "example": "故君子有不戰，戰必勝矣（《孟子》）",
+        "exampleTranslation": "所以君子要麼不戰，戰就一定勝利。"
+      },
+      {
+        "meaning": "形容詞：舊的、原來的",
+        "pos": "形容詞",
+        "example": "溫故而知新（《論語》）",
+        "exampleTranslation": "溫習舊的知識就能獲得新的體會。"
+      },
+      {
+        "meaning": "副詞：故意、特意",
+        "pos": "副詞",
+        "example": "廣故數言欲亡（《陳涉世家》）",
+        "exampleTranslation": "吳廣故意多次說想要逃跑。"
+      }
+    ],
+    "trapTip": "做題時先看詞性：放在句首多是「所以」；搭配「新」字多是「舊知識」；在動詞前多是「故意」。"
+  },
+  {
+    "id": "lex_33",
+    "word": "道",
+    "category": "一詞多義",
+    "jyutping": "dou6",
+    "pinyin": "dào",
+    "senses": [
+      {
+        "meaning": "名詞：道路",
+        "pos": "名詞",
+        "example": "道阻且長（《詩經》）",
+        "exampleTranslation": "道路險阻而又漫長。"
+      },
+      {
+        "meaning": "名詞：道理、規律、學說",
+        "pos": "名詞",
+        "example": "師道之不傳也久矣（《師說》）",
+        "exampleTranslation": "從師求學的風尚／道理很久沒流傳了。"
+      },
+      {
+        "meaning": "動詞：說、講",
+        "pos": "動詞",
+        "example": "不足為外人道也（《桃花源記》）",
+        "exampleTranslation": "不值得對外面的人說。"
+      },
+      {
+        "meaning": "名詞：方法、途徑",
+        "pos": "名詞",
+        "example": "得道多助，失道寡助（《孟子》）",
+        "exampleTranslation": "符合道義／治國正道者得到很多幫助。"
+      }
+    ],
+    "trapTip": "「師道」是從師的風尚／道理；「道之所存」是道理所在；對話前後的「道」則是「說」。"
+  },
+  {
+    "id": "lex_34",
+    "word": "書",
+    "category": "一詞多義",
+    "jyutping": "syu1",
+    "pinyin": "shū",
+    "senses": [
+      {
+        "meaning": "名詞：書信、信件",
+        "pos": "名詞",
+        "example": "烽火連三月，家書抵萬金（《春望》）",
+        "exampleTranslation": "戰火連綿三個月，一封家書抵得上萬兩黃金。"
+      },
+      {
+        "meaning": "動詞：寫、書寫",
+        "pos": "動詞",
+        "example": "大書特書",
+        "exampleTranslation": "大幅度地書寫記錄。"
+      },
+      {
+        "meaning": "名詞：書籍、文書",
+        "pos": "名詞",
+        "example": "讀書百遍，其義自見",
+        "exampleTranslation": "讀書讀上一百遍，意思自然顯現。"
+      }
+    ],
+    "trapTip": "古人寄「書」都是指「信件」，不是寄書本！"
+  },
+  {
+    "id": "lex_35",
+    "word": "病",
+    "category": "一詞多義",
+    "jyutping": "beng6",
+    "pinyin": "bìng",
+    "senses": [
+      {
+        "meaning": "動詞：擔心、憂慮",
+        "pos": "動詞",
+        "example": "君子病無能焉（《論語》）",
+        "exampleTranslation": "君子擔心自己沒有才能。"
+      },
+      {
+        "meaning": "名詞：缺點、毛病",
+        "pos": "名詞",
+        "example": "人皆有之，君子不病（如「弊病」）",
+        "exampleTranslation": "弊端、缺點。"
+      },
+      {
+        "meaning": "形容詞：困乏、疲憊",
+        "pos": "形容詞",
+        "example": "今日病矣，予助苗長矣（《揠苗助長》）",
+        "exampleTranslation": "今天累壞了，我幫禾苗長高了。"
+      },
+      {
+        "meaning": "名詞：重病、生病",
+        "pos": "名詞",
+        "example": "疾病相扶持",
+        "exampleTranslation": "生病時互相扶持。"
+      }
+    ],
+    "trapTip": "超級高頻！《論語》「君子病無能焉」的「病」解作「擔心、憂慮」，不是「生病」！"
+  },
+  {
+    "id": "lex_36",
+    "word": "顧",
+    "category": "一詞多義",
+    "jyutping": "gu3",
+    "pinyin": "gù",
+    "senses": [
+      {
+        "meaning": "動詞：回頭看、看",
+        "pos": "動詞",
+        "example": "顧野有麥場（《狼》）",
+        "exampleTranslation": "回頭看見田野裏有個麥場。"
+      },
+      {
+        "meaning": "動詞：拜訪、探望",
+        "pos": "動詞",
+        "example": "三顧臣於草廬之中（《出師表》）",
+        "exampleTranslation": "三次到茅屋中拜訪我。"
+      },
+      {
+        "meaning": "動詞：顧念、考慮",
+        "pos": "動詞",
+        "example": "相如顧召趙御史（《廉頗藺相如列傳》）",
+        "exampleTranslation": "藺相如回頭召見趙國御史。（「大行不顧細謹」則解「顧忌、考慮」。）"
+      },
+      {
+        "meaning": "副詞：只是、不過",
+        "pos": "副詞",
+        "example": "顧不如蜀鄙之僧哉？（《為學》）",
+        "exampleTranslation": "難道反而不如四川邊遠的和尚嗎？"
+      }
+    ],
+    "trapTip": "「三顧茅廬」是拜訪，「相如顧召」是回頭看，考試常要求分辨這兩種動作！"
+  },
+  {
+    "id": "lex_37",
+    "word": "謝",
+    "category": "一詞多義",
+    "jyutping": "ze6",
+    "pinyin": "xiè",
+    "senses": [
+      {
+        "meaning": "動詞：道歉、謝罪",
+        "pos": "動詞",
+        "example": "因賓客至藺相如門謝罪（《廉頗藺相如列傳》）",
+        "exampleTranslation": "透過門客到藺相如府門前道歉認錯。"
+      },
+      {
+        "meaning": "動詞：辭別、拒絕",
+        "pos": "動詞",
+        "example": "謝絕賓客",
+        "exampleTranslation": "推辭拒絕見客。"
+      },
+      {
+        "meaning": "動詞：凋落、衰敗",
+        "pos": "動詞",
+        "example": "花謝花飛花滿天",
+        "exampleTranslation": "花朵凋落，飄飛滿天。"
+      },
+      {
+        "meaning": "動詞：感謝",
+        "pos": "動詞",
+        "example": "拜謝",
+        "exampleTranslation": "行禮道謝。"
+      }
+    ],
+    "trapTip": "《史記》中的「謝」十次有八次是「道歉、認錯」或「告辭」，不只是現代的「多謝」！"
+  },
+  {
+    "id": "lex_38",
+    "word": "信",
+    "category": "一詞多義",
+    "jyutping": "seon3",
+    "pinyin": "xìn",
+    "senses": [
+      {
+        "meaning": "動詞：相信、信任",
+        "pos": "動詞",
+        "example": "願陛下親之信之（《出師表》）",
+        "exampleTranslation": "希望陛下親近他們、信任他們。"
+      },
+      {
+        "meaning": "副詞：的確、實在、誠然",
+        "pos": "副詞",
+        "example": "信然",
+        "exampleTranslation": "的確是這樣。"
+      },
+      {
+        "meaning": "名詞：誠信、信用",
+        "pos": "名詞",
+        "example": "人而無信，不知其可也（《論語》）",
+        "exampleTranslation": "做人沒有信用，不知怎麼行。"
+      },
+      {
+        "meaning": "名詞：信使、使者",
+        "pos": "名詞",
+        "example": "自可斷來信（《孔雀東南飛》）",
+        "exampleTranslation": "自然可以回絕前來的使者。"
+      }
+    ],
+    "trapTip": "古義「信」很少解作「信件（letter）」！信件叫「書」，而「信」解作「信用／確實／使者」。"
+  },
+  {
+    "id": "lex_39",
+    "word": "絕",
+    "category": "一詞多義",
+    "jyutping": "zyut6",
+    "pinyin": "jué",
+    "senses": [
+      {
+        "meaning": "動詞：橫渡（江河）",
+        "pos": "動詞",
+        "example": "假舟楫者，非能水也，而絕江河（《勸學》）",
+        "exampleTranslation": "藉助船隻的人，不是會游泳，卻能橫渡江河。"
+      },
+      {
+        "meaning": "副詞：極、非常",
+        "pos": "副詞",
+        "example": "以為妙絕（《口技》）",
+        "exampleTranslation": "認為好極了。"
+      },
+      {
+        "meaning": "動詞：斷絕、隔絕",
+        "pos": "動詞",
+        "example": "率妻子邑人來此絕境（《桃花源記》）",
+        "exampleTranslation": "來到這與世隔絕的地方。"
+      }
+    ],
+    "trapTip": "《勸學》必考：「絕江河」的「絕」不是斷絕，而是「橫渡」！"
+  },
+  {
+    "id": "lex_40",
+    "word": "假",
+    "category": "一詞多義",
+    "jyutping": "gaa2",
+    "pinyin": "jiǎ",
+    "senses": [
+      {
+        "meaning": "動詞：藉助、利用",
+        "pos": "動詞",
+        "example": "君子生非異也，善假於物也（《勸學》）",
+        "exampleTranslation": "君子本性並沒什麼不同，只是善於藉助外物罷了。"
+      },
+      {
+        "meaning": "動詞：借",
+        "pos": "動詞",
+        "example": "以是人多以書假余（《送東陽馬生序》）",
+        "exampleTranslation": "因此人們大多願意把書借給我。"
+      },
+      {
+        "meaning": "連詞：如果、假如",
+        "pos": "連詞",
+        "example": "假令",
+        "exampleTranslation": "假如。"
+      }
+    ],
+    "trapTip": "《勸學》「假輿馬」「假舟楫」都解作「藉助」，與「真假」無關！"
+  },
+  {
+    "id": "lex_41",
+    "word": "屬",
+    "category": "一詞多義",
+    "jyutping": "suk6 / zuk1",
+    "pinyin": "shǔ / zhǔ",
+    "senses": [
+      {
+        "meaning": "動詞：通「囑」，囑託、託付（讀 zuk1）",
+        "pos": "動詞",
+        "example": "屬予作文以記之（《岳陽樓記》）",
+        "exampleTranslation": "囑託我寫一篇文章來記述這件事。"
+      },
+      {
+        "meaning": "名詞：類、輩",
+        "pos": "名詞",
+        "example": "有良田美池桑竹之屬（《桃花源記》）",
+        "exampleTranslation": "有肥沃田地、美麗池塘、桑樹竹林這類東西。"
+      },
+      {
+        "meaning": "動詞：隸屬、歸屬",
+        "pos": "動詞",
+        "example": "司命之所屬（《扁鵲見蔡桓公》）",
+        "exampleTranslation": "屬於司命神掌管的範圍。"
+      }
+    ],
+    "trapTip": "《岳陽樓記》「屬予作文」是通假字考點：記住「屬」通「囑」（囑託）。"
+  },
+  {
+    "id": "lex_42",
+    "word": "得",
+    "category": "一詞多義",
+    "jyutping": "dak1",
+    "pinyin": "dé",
+    "senses": [
+      {
+        "meaning": "動詞：得到、獲得",
+        "pos": "動詞",
+        "example": "二者不可得兼（《魚我所欲也》）",
+        "exampleTranslation": "這兩樣東西不能同時得到。"
+      },
+      {
+        "meaning": "能願動詞：能夠、可以",
+        "pos": "動詞",
+        "example": "安得廣廈千萬間（《茅屋為秋風所破歌》）",
+        "exampleTranslation": "哪裏能得到千萬間寬敞的房屋？"
+      },
+      {
+        "meaning": "通假字：通「德」，感激、恩惠",
+        "pos": "動詞",
+        "example": "所識窮乏者得我與？（《魚我所欲也》）",
+        "exampleTranslation": "我所認識的窮困的人會感激我的恩德嗎？"
+      }
+    ],
+    "trapTip": "看到「得我與」，立刻醒起這是《魚我所欲也》的通假字「得」通「德」（感激恩惠）！"
+  },
+  {
+    "id": "lex_43",
+    "word": "觀",
+    "category": "一詞多義",
+    "jyutping": "gun1 / gun3",
+    "pinyin": "guān / guàn",
+    "senses": [
+      {
+        "meaning": "名詞：景象、景觀",
+        "pos": "名詞",
+        "example": "此則岳陽樓之大觀也（《岳陽樓記》）",
+        "exampleTranslation": "這就是岳陽樓的雄偉景象。"
+      },
+      {
+        "meaning": "動詞：觀看、賞覽",
+        "pos": "動詞",
+        "example": "予觀夫巴陵勝狀（《岳陽樓記》）",
+        "exampleTranslation": "我觀看那巴陵郡的優美景色。"
+      },
+      {
+        "meaning": "名詞：道觀、樓閣（讀 gun3）",
+        "pos": "名詞",
+        "example": "遊玄都觀",
+        "exampleTranslation": "遊覽玄都觀。"
+      }
+    ],
+    "trapTip": "《岳陽樓記》「大觀」是名詞「宏偉景象」，別只譯作「看」！"
+  },
+  {
+    "id": "lex_44",
+    "word": "引",
+    "category": "一詞多義",
+    "jyutping": "jan5",
+    "pinyin": "yǐn",
+    "senses": [
+      {
+        "meaning": "動詞：延請、拉",
+        "pos": "動詞",
+        "example": "引趙使者藺相如（《廉頗藺相如列傳》）",
+        "exampleTranslation": "延請趙國使者藺相如入內。"
+      },
+      {
+        "meaning": "動詞：舉起、拿",
+        "pos": "動詞",
+        "example": "引壺觴以自酌（《歸去來兮辭》）",
+        "exampleTranslation": "拿起酒壺酒杯自斟自飲。"
+      },
+      {
+        "meaning": "動詞：稱引、援引",
+        "pos": "動詞",
+        "example": "不宜妄自菲薄，引喻失義（《出師表》）",
+        "exampleTranslation": "不應該隨意看輕自己，說話引用不恰當的比喻。"
+      }
+    ],
+    "trapTip": "「引喻失義」的「引」是「援引、引用」，而「引趙使者」是「接見、延請」。"
+  },
+  {
+    "id": "lex_45",
+    "word": "卻",
+    "category": "一詞多義",
+    "jyutping": "koek3",
+    "pinyin": "què",
+    "senses": [
+      {
+        "meaning": "動詞：後退、退卻",
+        "pos": "動詞",
+        "example": "相如因持璧卻立（《廉頗藺相如列傳》）",
+        "exampleTranslation": "藺相如於是拿著和氏璧向後退著站立。"
+      },
+      {
+        "meaning": "動詞：打退、推辭",
+        "pos": "動詞",
+        "example": "李牧連卻之（《六國論》）",
+        "exampleTranslation": "李牧接連打退了秦軍。"
+      },
+      {
+        "meaning": "副詞：反而、可是",
+        "pos": "副詞",
+        "example": "卻看妻子愁何在（《聞官軍收河南河北》）",
+        "exampleTranslation": "回頭看妻子兒女，哪裏還有愁容？（此處「卻」解「回頭、再」。）"
+      }
+    ],
+    "trapTip": "《六國論》「李牧連卻之」解「擊退」；《史記》「卻立」解「向後退」，都是動詞！"
+  },
+  {
+    "id": "lex_46",
+    "word": "知",
+    "category": "通假字",
+    "jyutping": "zi1 / zi3",
+    "pinyin": "zhī / zhì",
+    "senses": [
+      {
+        "meaning": "通「智」：智慧、明智的人（讀 zi3）",
+        "pos": "名詞",
+        "example": "仁者安仁，知者利仁（《論語》）",
+        "exampleTranslation": "仁德的人安守仁德，有智慧的人利用仁德。"
+      },
+      {
+        "meaning": "動詞：知道、了解（本義）",
+        "pos": "動詞",
+        "example": "父母之年，不可不知也（《論語》）",
+        "exampleTranslation": "父母的年紀，不可以不知道。"
+      }
+    ],
+    "trapTip": "凡在「知者」「知之」「則知明而行無過矣」（《勸學》）中，多數通「智」（聰明、智慧）！"
+  },
+  {
+    "id": "lex_47",
+    "word": "生",
+    "category": "通假字",
+    "jyutping": "saang1 / sing3",
+    "pinyin": "shēng / xìng",
+    "senses": [
+      {
+        "meaning": "通「性」：天性、本性（讀 sing3）",
+        "pos": "名詞",
+        "example": "君子生非異也，善假於物也（《勸學》）",
+        "exampleTranslation": "君子的天性並沒什麼不同，只是善於藉助外物罷了。"
+      },
+      {
+        "meaning": "名詞：生命（本義）",
+        "pos": "名詞",
+        "example": "生，亦我所欲也（《魚我所欲也》）",
+        "exampleTranslation": "生命，也是我所喜愛的。"
+      }
+    ],
+    "trapTip": "《勸學》頭號通假字：「君子生非異也」的「生」必答「通『性』，天性／資質」！"
+  },
+  {
+    "id": "lex_48",
+    "word": "輮",
+    "category": "通假字",
+    "jyutping": "jau4",
+    "pinyin": "róu",
+    "senses": [
+      {
+        "meaning": "通「煣」：用火烤使木頭彎曲",
+        "pos": "動詞",
+        "example": "木直中繩，輮以為輪（《勸學》）",
+        "exampleTranslation": "木材筆直符合墨線標準，用火烘烤使它彎曲做成車輪。"
+      }
+    ],
+    "trapTip": "2027 熱門《勸學》必背字：「輮」通「煣」，解釋時寫明「用火烤使彎曲」最穩拿分！"
+  },
+  {
+    "id": "lex_49",
+    "word": "有",
+    "category": "通假字",
+    "jyutping": "jau5 / jau6",
+    "pinyin": "yǒu / yòu",
+    "senses": [
+      {
+        "meaning": "通「又」：用在整數與零數之間（讀 jau6）",
+        "pos": "連詞",
+        "example": "雖有槁暴，不復挺者（《勸學》）",
+        "exampleTranslation": "即使又曬乾枯了，也不再挺直。"
+      },
+      {
+        "meaning": "動詞：擁有（本義）",
+        "pos": "動詞",
+        "example": "君子有九思",
+        "exampleTranslation": "君子有九項思考。"
+      }
+    ],
+    "trapTip": "「雖有槁暴」裏的「有」不是「擁有」，是通「又」！「槁暴」的「暴」通「曝」（日曬）。"
+  },
+  {
+    "id": "lex_50",
+    "word": "暴",
+    "category": "通假字",
+    "jyutping": "buk6 / bou6",
+    "pinyin": "pù / bào",
+    "senses": [
+      {
+        "meaning": "通「曝」：在陽光下曬（讀 buk6）",
+        "pos": "動詞",
+        "example": "雖有槁暴，不復挺者（《勸學》）",
+        "exampleTranslation": "即使又乾枯曝曬，也不會再挺直。"
+      },
+      {
+        "meaning": "形容詞：粗暴、兇猛",
+        "pos": "形容詞",
+        "example": "暴秦之欲無厭（《六國論》）",
+        "exampleTranslation": "殘暴的秦國慾望沒有止境。"
+      }
+    ],
+    "trapTip": "「槁暴」讀「稿僕」，指乾枯日曬；「暴秦」才解作殘暴！"
+  },
+  {
+    "id": "lex_51",
+    "word": "受",
+    "category": "通假字",
+    "jyutping": "sau6",
+    "pinyin": "shòu",
+    "senses": [
+      {
+        "meaning": "通「授」：傳授、教授",
+        "pos": "動詞",
+        "example": "師者，所以傳道受業解惑也（《師說》）",
+        "exampleTranslation": "老師，是用來傳授道理、教授學業、解答疑惑的人。"
+      },
+      {
+        "meaning": "動詞：接受、承受",
+        "pos": "動詞",
+        "example": "受任於敗軍之際（《出師表》）",
+        "exampleTranslation": "在軍隊失敗之際接受重任。"
+      }
+    ],
+    "trapTip": "《師說》「受業」是老師「傳授」學業（通「授」），不是學生「接受」學業！"
+  },
+  {
+    "id": "lex_52",
+    "word": "不",
+    "category": "通假字",
+    "jyutping": "bat1 / fau2",
+    "pinyin": "bù / fǒu",
+    "senses": [
+      {
+        "meaning": "通「否」：放在句尾表疑問（讀 fau2）",
+        "pos": "副詞",
+        "example": "或師焉，或不焉（《師說》）",
+        "exampleTranslation": "有的向老師學習，有的卻不向老師學習（此句亦可作「不」；問句如「秦王以十五城請易寡人之璧，可予不？」必通「否」）。"
+      },
+      {
+        "meaning": "副詞：否定詞，沒有、不（本義）",
+        "pos": "副詞",
+        "example": "不恥下問",
+        "exampleTranslation": "不以向地位低於自己的人請教為恥。"
+      }
+    ],
+    "trapTip": "疑問句句尾出現「……不？」（例如「可予不？」），一律解作「否／嗎」！"
+  },
+  {
+    "id": "lex_53",
+    "word": "闢",
+    "category": "通假字",
+    "jyutping": "pik1 / bei6",
+    "pinyin": "pì / bì",
+    "senses": [
+      {
+        "meaning": "通「避」：躲避、迴避（讀 bei6）",
+        "pos": "動詞",
+        "example": "故患有所不闢也（《魚我所欲也》）",
+        "exampleTranslation": "所以有的禍患是（我）不躲避的。"
+      },
+      {
+        "meaning": "動詞：開闢、打開",
+        "pos": "動詞",
+        "example": "開闢鴻蒙",
+        "exampleTranslation": "開闢天地。"
+      }
+    ],
+    "trapTip": "《魚我所欲也》高頻通假字！「不闢」解「不躲避」，和「開闢」毫不相干！"
+  },
+  {
+    "id": "lex_54",
+    "word": "辯",
+    "category": "通假字",
+    "jyutping": "bin6",
+    "pinyin": "biàn",
+    "senses": [
+      {
+        "meaning": "通「辨」：分辨、辨別",
+        "pos": "動詞",
+        "example": "萬鍾則不辯禮義而受之（《魚我所欲也》）",
+        "exampleTranslation": "優厚的俸祿卻不分辨是否符合禮義就接受它。"
+      },
+      {
+        "meaning": "動詞：辯論、爭辯",
+        "pos": "動詞",
+        "example": "雄辯",
+        "exampleTranslation": "有力的辯論。"
+      }
+    ],
+    "trapTip": "「不辯禮義」是「不分辨禮義」，注意通假寫法是「辨」而不是「辯」。"
+  },
+  {
+    "id": "lex_55",
+    "word": "具",
+    "category": "通假字",
+    "jyutping": "geoi6",
+    "pinyin": "jù",
+    "senses": [
+      {
+        "meaning": "通「俱」：全部、都",
+        "pos": "副詞",
+        "example": "百廢具興（《岳陽樓記》）",
+        "exampleTranslation": "一切荒廢了的事業都興辦起來了。"
+      },
+      {
+        "meaning": "動詞：準備、具有",
+        "pos": "動詞",
+        "example": "具言所聞（《桃花源記》）",
+        "exampleTranslation": "（此句亦解「詳細、全部地」。）"
+      }
+    ],
+    "trapTip": "《岳陽樓記》「百廢具興」必考通假：「具」通「俱」，解作「全部、都」。"
+  },
+  {
+    "id": "lex_56",
+    "word": "厭",
+    "category": "通假字",
+    "jyutping": "jim3",
+    "pinyin": "yàn",
+    "senses": [
+      {
+        "meaning": "滿足（古義／通「饜」）",
+        "pos": "動詞",
+        "example": "暴秦之欲無厭（《六國論》）",
+        "exampleTranslation": "殘暴的秦國的慾望沒有滿足的時候。"
+      },
+      {
+        "meaning": "厭惡、嫌棄（今義）",
+        "pos": "動詞",
+        "example": "學而不厭（《論語》）",
+        "exampleTranslation": "學習而不覺得滿足（亦即不厭倦）。"
+      }
+    ],
+    "trapTip": "「無厭」不是「不討厭」，而是「沒有滿足（貪得無厭）」！"
+  },
+  {
+    "id": "lex_57",
+    "word": "樹",
+    "category": "詞類活用",
+    "jyutping": "syu6",
+    "pinyin": "shù",
+    "senses": [
+      {
+        "meaning": "名詞作動詞：種植",
+        "pos": "動詞",
+        "example": "何不樹之於無何有之鄉（《逍遙遊》）",
+        "exampleTranslation": "為甚麼不把它種植在空曠無人的地方？"
+      },
+      {
+        "meaning": "名詞：樹木（本義）",
+        "pos": "名詞",
+        "example": "今子有大樹，患其無用（《逍遙遊》）",
+        "exampleTranslation": "現在你有一棵大樹，擔憂它沒有用處。"
+      }
+    ],
+    "trapTip": "名詞後面直接接賓語「之」時，幾乎肯定活用作動詞！「樹之」＝種植它。"
+  },
+  {
+    "id": "lex_58",
+    "word": "水",
+    "category": "詞類活用",
+    "jyutping": "seoi2",
+    "pinyin": "shuǐ",
+    "senses": [
+      {
+        "meaning": "名詞作動詞：游泳",
+        "pos": "動詞",
+        "example": "假舟楫者，非能水也，而絕江河（《勸學》）",
+        "exampleTranslation": "藉助船隻的人，不是會游泳，卻能橫渡江河。"
+      }
+    ],
+    "trapTip": "助動詞「能」後面通常接動詞，所以「能水」的「水」一定是「游泳」！"
+  },
+  {
+    "id": "lex_59",
+    "word": "利",
+    "category": "詞類活用",
+    "jyutping": "lei6",
+    "pinyin": "lì",
+    "senses": [
+      {
+        "meaning": "意動用法：以……為利、認為……有利",
+        "pos": "動詞",
+        "example": "仁者安仁，知者利仁（《論語》）",
+        "exampleTranslation": "仁德的人安守仁德，聰明的人認為仁德有利而實行它。"
+      },
+      {
+        "meaning": "名詞：利益、好處",
+        "pos": "名詞",
+        "example": "君子喻於義，小人喻於利（《論語》）",
+        "exampleTranslation": "君子明白道義，小人明白利益。"
+      }
+    ],
+    "trapTip": "看到「名詞／形容詞＋賓語」表達主觀想法時，試用「認為……是／以……為」來翻譯！"
+  },
+  {
+    "id": "lex_60",
+    "word": "恥",
+    "category": "詞類活用",
+    "jyutping": "ci2",
+    "pinyin": "chǐ",
+    "senses": [
+      {
+        "meaning": "意動用法：以……為恥、認為……可恥",
+        "pos": "動詞",
+        "example": "巫醫樂師百工之人，不恥相師（《師說》）",
+        "exampleTranslation": "巫醫、樂師和各類工匠，不以互相拜師學習為恥。"
+      },
+      {
+        "meaning": "意動用法：覺得……羞愧",
+        "pos": "動詞",
+        "example": "而恥學於師（《師說》）",
+        "exampleTranslation": "卻以向老師學習為恥。"
+      }
+    ],
+    "trapTip": "《師說》核心句型：「恥＋動作」＝以「某動作」為恥，翻譯必須補出「以……為」。"
+  },
+  {
+    "id": "lex_61",
+    "word": "師",
+    "category": "詞類活用",
+    "jyutping": "si1",
+    "pinyin": "shī",
+    "senses": [
+      {
+        "meaning": "意動用法：以……為師、向……學習",
+        "pos": "動詞",
+        "example": "吾從而師之（《師說》）",
+        "exampleTranslation": "我跟隨他並以他為老師。"
+      },
+      {
+        "meaning": "名詞作動詞：從師學習",
+        "pos": "動詞",
+        "example": "師道之不傳也久矣（《師說》）",
+        "exampleTranslation": "從師學習的風尚沒有流傳已經很久了。"
+      },
+      {
+        "meaning": "名詞：老師（本義）",
+        "pos": "名詞",
+        "example": "古之學者必有師（《師說》）",
+        "exampleTranslation": "古代求學的人一定有老師。"
+      }
+    ],
+    "trapTip": "「師之」＝拜他為師，「相師」＝互相學習，「必有師」才是名詞「老師」。"
+  },
+  {
+    "id": "lex_62",
+    "word": "完",
+    "category": "詞類活用",
+    "jyutping": "jyun4",
+    "pinyin": "wán",
+    "senses": [
+      {
+        "meaning": "使動用法：使……完整",
+        "pos": "動詞",
+        "example": "臣請完璧歸趙（《廉頗藺相如列傳》）",
+        "exampleTranslation": "請讓我使和氏璧完整無缺地送回趙國。"
+      }
+    ],
+    "trapTip": "成語「完璧歸趙」的「完」不是形容詞「完整」，而是使動「使（璧）完整」！"
+  },
+  {
+    "id": "lex_63",
+    "word": "急",
+    "category": "詞類活用",
+    "jyutping": "gap1",
+    "pinyin": "jí",
+    "senses": [
+      {
+        "meaning": "意動／為動用法：以……為急、先考慮……",
+        "pos": "動詞",
+        "example": "先國家之急而後私仇也（《廉頗藺相如列傳》）",
+        "exampleTranslation": "（此句「先、後」為意動：以國家之急為先，以私仇為後。）"
+      },
+      {
+        "meaning": "名詞：危急的事",
+        "pos": "名詞",
+        "example": "國家之急",
+        "exampleTranslation": "國家的危急事件。"
+      }
+    ],
+    "trapTip": "「先國家之急」的「先」＝「把……放在前面」，「後」＝「把……放在後面」！"
+  },
+  {
+    "id": "lex_64",
+    "word": "禮",
+    "category": "詞類活用",
+    "jyutping": "lai5",
+    "pinyin": "lǐ",
+    "senses": [
+      {
+        "meaning": "名詞作動詞：以禮對待",
+        "pos": "動詞",
+        "example": "禮賢下士",
+        "exampleTranslation": "以禮節對待賢才，謙遜待人。"
+      },
+      {
+        "meaning": "名詞：禮節、禮義（本義）",
+        "pos": "名詞",
+        "example": "克己復禮為仁（《論語》）",
+        "exampleTranslation": "克制自己，使言行回歸禮法，這就是仁德。"
+      }
+    ],
+    "trapTip": "「禮」後面跟人名或「賢／士」時，活用為動詞「以禮相待」。"
+  },
+  {
+    "id": "lex_65",
+    "word": "日",
+    "category": "詞類活用",
+    "jyutping": "jat6",
+    "pinyin": "rì",
+    "senses": [
+      {
+        "meaning": "名詞作狀語：每天、一天天地",
+        "pos": "副詞",
+        "example": "日削月割，以趨於亡（《六國論》）",
+        "exampleTranslation": "一天天地割削土地，一個月一個月地割讓，從而走向滅亡。"
+      },
+      {
+        "meaning": "名詞：太陽、日子（本義）",
+        "pos": "名詞",
+        "example": "日星隱耀（《岳陽樓記》）",
+        "exampleTranslation": "太陽和星星隱藏起光芒。"
+      }
+    ],
+    "trapTip": "時間名詞（日、月、歲、朝、夕）放在動詞前面，幾乎一律譯作「每天／每月／每年／在早上」！"
+  },
+  {
+    "id": "lex_66",
+    "word": "庶",
+    "category": "實詞",
+    "jyutping": "syu3",
+    "pinyin": "shù",
+    "senses": [
+      {
+        "meaning": "名詞：平民、百姓（如「庶人」）",
+        "pos": "名詞",
+        "example": "庶民不悔（《禮記》）",
+        "exampleTranslation": "普通百姓不抱怨。"
+      },
+      {
+        "meaning": "副詞：希望、大概、差不多",
+        "pos": "副詞",
+        "example": "庶竭駑鈍，攘除奸凶（《出師表》）",
+        "exampleTranslation": "希望竭盡自己遲鈍平庸的才能，掃除奸邪兇惡的敵人。"
+      },
+      {
+        "meaning": "形容詞：眾多",
+        "pos": "形容詞",
+        "example": "富庶",
+        "exampleTranslation": "富裕而人口眾多。"
+      }
+    ],
+    "trapTip": "《出師表》「庶竭駑鈍」中的「庶」表示謙遜的希望（「希望／得以」），不是百姓！"
+  },
+  {
+    "id": "lex_67",
+    "word": "嘗",
+    "category": "實詞",
+    "jyutping": "soeng4",
+    "pinyin": "cháng",
+    "senses": [
+      {
+        "meaning": "副詞：曾經",
+        "pos": "副詞",
+        "example": "吾嘗終日而思矣（《勸學》）",
+        "exampleTranslation": "我曾經整天思考。"
+      },
+      {
+        "meaning": "動詞：品嚐、嘗試",
+        "pos": "動詞",
+        "example": "臥薪嘗膽（《史記》典故）",
+        "exampleTranslation": "睡在柴草上，品嚐苦膽。"
+      }
+    ],
+    "trapTip": "文言裏看到「嘗」，九成以上解作時間副詞「曾經」，而不是「品嚐」！"
+  },
+  {
+    "id": "lex_68",
+    "word": "謂",
+    "category": "實詞",
+    "jyutping": "wai6",
+    "pinyin": "wèi",
+    "senses": [
+      {
+        "meaning": "動詞：對……說、告訴",
+        "pos": "動詞",
+        "example": "惠子謂莊子曰（《逍遙遊》）",
+        "exampleTranslation": "惠子對莊子說。"
+      },
+      {
+        "meaning": "動詞：稱為、叫做",
+        "pos": "動詞",
+        "example": "此之謂失其本心（《魚我所欲也》）",
+        "exampleTranslation": "這就叫做喪失了人的本心。"
+      }
+    ],
+    "trapTip": "「A 謂 B 曰」＝ A 對 B 說；「此之謂……」＝ 這就是所謂……／這叫做……。"
+  },
+  {
+    "id": "lex_69",
+    "word": "既",
+    "category": "實詞",
+    "jyutping": "gei3",
+    "pinyin": "jì",
+    "senses": [
+      {
+        "meaning": "副詞：已經",
+        "pos": "副詞",
+        "example": "既加冠，益慕聖賢之道（《送東陽馬生序》）",
+        "exampleTranslation": "已經行了加冠禮，更加仰慕聖賢的學說。"
+      },
+      {
+        "meaning": "連詞：既然",
+        "pos": "連詞",
+        "example": "既來之，則安之（《論語》）",
+        "exampleTranslation": "既然使他們來了，就要使他們安頓下來。"
+      }
+    ],
+    "trapTip": "句首引出後續動作通常譯「……之後／已經」，後接「則」多譯「既然」。"
+  },
+  {
+    "id": "lex_70",
+    "word": "誠",
+    "category": "實詞",
+    "jyutping": "sing4",
+    "pinyin": "chéng",
+    "senses": [
+      {
+        "meaning": "副詞：確實、實在",
+        "pos": "副詞",
+        "example": "此誠危急存亡之秋也（《出師表》）",
+        "exampleTranslation": "這實在是國家危急存亡的關鍵時刻。"
+      },
+      {
+        "meaning": "連詞：如果、果真",
+        "pos": "連詞",
+        "example": "誠如是，則霸業可成（《隆中對》）",
+        "exampleTranslation": "如果真的這樣，那麼霸業就能成功。"
+      },
+      {
+        "meaning": "名詞：誠意、真誠",
+        "pos": "名詞",
+        "example": "精誠所至，金石為開",
+        "exampleTranslation": "真誠之心到達極點，金石都能為之裂開。"
+      }
+    ],
+    "trapTip": "「誠宜」「誠知」「此誠」裏的「誠」都譯「確實、實在」；「誠能」則譯「如果能夠」。"
+  },
+  {
+    "id": "lex_71",
+    "word": "固",
+    "category": "實詞",
+    "jyutping": "gu3",
+    "pinyin": "gù",
+    "senses": [
+      {
+        "meaning": "副詞：本來、原本",
+        "pos": "副詞",
+        "example": "夫子固拙於用大矣（《逍遙遊》）",
+        "exampleTranslation": "先生你本來就不善於使用大物件啊。"
+      },
+      {
+        "meaning": "形容詞：穩固、堅固",
+        "pos": "形容詞",
+        "example": "固國不以山谿之險（《孟子》）",
+        "exampleTranslation": "鞏固國防不靠山河險要。"
+      }
+    ],
+    "trapTip": "看到「固」在形容詞或動詞前，先代入「本來／確實」試讀（如「固無足」＝本來沒腳）。"
+  },
+  {
+    "id": "lex_72",
+    "word": "悉",
+    "category": "實詞",
+    "jyutping": "sik1",
+    "pinyin": "xī",
+    "senses": [
+      {
+        "meaning": "副詞：全部、都",
+        "pos": "副詞",
+        "example": "悉以咨之（《出師表》）",
+        "exampleTranslation": "全部拿來詢問他們。"
+      },
+      {
+        "meaning": "動詞：詳知、熟悉",
+        "pos": "動詞",
+        "example": "洞悉",
+        "exampleTranslation": "清楚徹底地了解。"
+      }
+    ],
+    "trapTip": "《出師表》「悉以咨之」中的「悉」解作「全部、一概」，記住「悉＝都、全」！"
+  }
+]
