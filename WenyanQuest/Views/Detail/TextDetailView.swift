@@ -568,7 +568,7 @@ struct TextDetailView: View {
                                     systemImage: "sparkles"
                                 )
                                 Spacer()
-                                SpeechButton(text: point.example, compact: true, tint: DuoColor.royalPurple)
+                                SpeechButton(text: point.example, tint: DuoColor.royalPurple, compact: true)
                             }
 
                             Text("「\(point.example.localizedScript(mode))」")

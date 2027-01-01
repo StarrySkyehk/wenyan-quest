@@ -343,7 +343,7 @@ struct WritingDetailView: View {
 
                     Spacer()
 
-                    SpeechButton(text: item.quote, compact: true, tint: DuoColor.skyBlue)
+                    SpeechButton(text: item.quote, tint: DuoColor.skyBlue, compact: true)
 
                     Button {
                         FeedbackService.shared.playMatch()
@@ -455,7 +455,7 @@ struct WritingDetailView: View {
                                     Button {
                                         FeedbackService.shared.playTap()
                                         withAnimation(.spring(response: 0.25, dampingFraction: 0.8)) {
-                                            revealedDrillIds.remove(drill.id)
+                                            _ = revealedDrillIds.remove(drill.id)
                                         }
                                     } label: {
                                         Text("收起".localizedScript(mode))
@@ -482,7 +482,7 @@ struct WritingDetailView: View {
                             Button {
                                 FeedbackService.shared.playTap()
                                 withAnimation(.spring(response: 0.28, dampingFraction: 0.8)) {
-                                    revealedDrillIds.insert(drill.id)
+                                    _ = revealedDrillIds.insert(drill.id)
                                 }
                             } label: {
                                 HStack(spacing: 8) {

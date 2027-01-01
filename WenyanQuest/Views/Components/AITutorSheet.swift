@@ -324,8 +324,8 @@ struct AITutorSheet: View {
 
                             SpeechButton(
                                 text: message.text,
-                                compact: true,
-                                tint: DuoColor.skyBlue
+                                tint: DuoColor.skyBlue,
+                                compact: true
                             )
                         }
                     }

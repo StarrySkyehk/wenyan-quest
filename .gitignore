@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS / Xcode
+.DS_Store
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+build/
+*.ipa
+*.xcarchive

@@ -371,8 +371,8 @@ struct MatchPairsGameView: View {
 
                                 SpeechButton(
                                     text: entry.word,
-                                    compact: true,
-                                    tint: DuoColor.skyBlue
+                                    tint: DuoColor.skyBlue,
+                                    compact: true
                                 )
                             }
                             .padding(.vertical, 6)

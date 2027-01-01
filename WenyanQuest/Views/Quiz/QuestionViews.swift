@@ -372,7 +372,7 @@ struct WordOrderQuestionView: View {
                                         guard !isLocked else { return }
                                         FeedbackService.shared.playTap()
                                         withAnimation(.spring(response: 0.22, dampingFraction: 0.75)) {
-                                            chosenIndices.remove(at: pos)
+                                            _ = chosenIndices.remove(at: pos)
                                         }
                                     }
                                 }

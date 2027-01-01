@@ -40,7 +40,7 @@ private enum ClozeLevel: Int, CaseIterable, Identifiable {
     }
 }
 
-private struct ClozeSegment: Identifiable {
+private struct ClozePracticeSegment: Identifiable {
     let id: Int
     let text: String
     let blankIndex: Int?
@@ -928,9 +928,9 @@ struct ClozePracticeView: View {
         prepareQuote()
     }
 
-    private func splitSentence(_ sentence: String, blanks: [String]) -> [ClozeSegment] {
+    private func splitSentence(_ sentence: String, blanks: [String]) -> [ClozePracticeSegment] {
         guard !blanks.isEmpty else {
-            return [ClozeSegment(id: 0, text: sentence, blankIndex: nil)]
+            return [ClozePracticeSegment(id: 0, text: sentence, blankIndex: nil)]
         }
 
         // Find non-overlapping ranges for each blank in order
@@ -950,24 +950,24 @@ struct ClozePracticeView: View {
 
         matched.sort { $0.range.lowerBound < $1.range.lowerBound }
 
-        var segments: [ClozeSegment] = []
+        var segments: [ClozePracticeSegment] = []
         var cursor = sentence.startIndex
         var nextId = 0
 
         for item in matched {
             if cursor < item.range.lowerBound {
                 let prefix = String(sentence[cursor..<item.range.lowerBound])
-                segments.append(ClozeSegment(id: nextId, text: prefix, blankIndex: nil))
+                segments.append(ClozePracticeSegment(id: nextId, text: prefix, blankIndex: nil))
                 nextId += 1
             }
-            segments.append(ClozeSegment(id: nextId, text: blanks[item.blankIndex], blankIndex: item.blankIndex))
+            segments.append(ClozePracticeSegment(id: nextId, text: blanks[item.blankIndex], blankIndex: item.blankIndex))
             nextId += 1
             cursor = item.range.upperBound
         }
 
         if cursor < sentence.endIndex {
             let tail = String(sentence[cursor..<sentence.endIndex])
-            segments.append(ClozeSegment(id: nextId, text: tail, blankIndex: nil))
+            segments.append(ClozePracticeSegment(id: nextId, text: tail, blankIndex: nil))
         }
 
         return segments

@@ -272,8 +272,8 @@ struct GlossDetailSheet: View {
                                     Spacer()
                                     SpeechButton(
                                         text: contextSentence,
-                                        compact: true,
-                                        tint: DuoColor.skyBlue
+                                        tint: DuoColor.skyBlue,
+                                        compact: true
                                     )
                                 }
 
